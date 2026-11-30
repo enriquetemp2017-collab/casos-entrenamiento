@@ -7,55 +7,56 @@
 <meta name="description" content="Casos de entrenamiento Westgate con su solución en audio: qué decir, y si te contestan esto, qué decir después. En español y en inglés.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#14263f">
+<meta name="theme-color" content="#c96f2e">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #eef1f5; color: #1c2733; line-height: 1.5; }
-  header { background: #14263f; color: #fff; padding: 28px 20px 22px; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #fdf6ec; color: #3a2a1a; line-height: 1.55; }
+  header { background: linear-gradient(135deg, #b85c1e, #e08a3c); color: #fff; padding: 28px 20px 24px; border-radius: 0 0 26px 26px; }
   header .wrap, main .wrap, footer .wrap { max-width: 720px; margin: 0 auto; }
-  header h1 { font-size: 26px; letter-spacing: .5px; }
-  header .sub { color: #c9d4e4; font-size: 14px; margin-top: 4px; }
+  header h1 { font-size: 27px; letter-spacing: .5px; }
+  header .sub { color: #ffeeda; font-size: 14px; margin-top: 4px; }
   header .stats { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
-  header .stat { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: 20px; padding: 5px 12px; font-size: 13px; color: #e8eef7; }
-  header .hint { margin-top: 12px; font-size: 13.5px; color: #ffd97a; font-weight: 600; }
+  header .stat { background: rgba(255,255,255,.20); border: 1px solid rgba(255,255,255,.32); border-radius: 20px; padding: 5px 12px; font-size: 13px; color: #fff8ef; }
+  header .hint { margin-top: 12px; font-size: 13.5px; color: #ffe9a8; font-weight: 600; }
+  header .warm { margin-top: 10px; font-size: 15px; color: #fff3e0; }
   main { padding: 16px 12px 40px; }
-  .card { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(20,38,63,.10); padding: 18px 18px 16px; margin-bottom: 16px; }
-  .case-num { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #b8860b; }
-  .card h2 { font-size: 20px; margin: 4px 0 8px; color: #14263f; }
-  .family { font-size: 14.5px; color: #44566b; margin-bottom: 6px; }
-  .family b { color: #14263f; }
-  .family-en { font-size: 14px; color: #7a8a9c; font-style: italic; margin-bottom: 12px; }
-  .btn { display: block; width: 100%; padding: 15px 16px; font-size: 16px; font-weight: 700; text-align: center; color: #fff; background: #1d5fae; border: none; border-radius: 12px; cursor: pointer; margin-top: 10px; }
-  .btn:active { background: #17497f; }
-  .btn.secondary { background: #fff; color: #1d5fae; border: 1.5px solid #b9d2ea; }
-  .btn.gold { background: #b8860b; }
-  .btn.branch-yes { background: #1e7a34; }
-  .btn.branch-no { background: #8a5a00; }
-  .btn.small { font-size: 14px; padding: 10px 14px; }
-  .back-link { display: inline-block; font-size: 14px; font-weight: 700; color: #1d5fae; background: none; border: none; cursor: pointer; padding: 6px 0; margin-bottom: 8px; }
-  .step-title { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #b8860b; margin-bottom: 4px; }
-  .node-title { font-size: 21px; color: #14263f; margin-bottom: 14px; }
-  .quote-en { background: #eaf2fb; border-left: 4px solid #1d5fae; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 17px; font-weight: 600; color: #14263f; }
-  .quote-es { background: #f7f9fc; border: 1px solid #e6ebf1; border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; font-size: 15px; color: #44566b; }
-  .audio-label { font-size: 13px; font-weight: 700; color: #14263f; margin: 12px 0 6px; }
+  .card { background: #fffdf8; border: 1px solid #f3e2c8; border-radius: 18px; box-shadow: 0 2px 10px rgba(180,110,40,.10); padding: 20px 18px 16px; margin-bottom: 16px; }
+  .case-num { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #c96f2e; }
+  .card h2 { font-size: 20px; margin: 4px 0 8px; color: #7a3c10; }
+  .family { font-size: 14.5px; color: #6b5138; margin-bottom: 6px; }
+  .family b { color: #7a3c10; }
+  .family-en { font-size: 14px; color: #9a7b5c; font-style: italic; margin-bottom: 12px; }
+  .btn { display: block; width: 100%; padding: 16px 16px; font-size: 16px; font-weight: 700; text-align: center; color: #fff; background: #e07b39; border: none; border-radius: 16px; cursor: pointer; margin-top: 10px; }
+  .btn:active { background: #c25e1f; }
+  .btn.secondary { background: #fffdf8; color: #c25e1f; border: 1.5px solid #f0c9a0; }
+  .btn.gold { background: #e8a04c; }
+  .btn.branch-yes { background: #5b8c5a; }
+  .btn.branch-no { background: #a06a35; }
+  .btn.small { font-size: 14px; padding: 11px 14px; }
+  .back-link { display: inline-block; font-size: 14px; font-weight: 700; color: #c25e1f; background: none; border: none; cursor: pointer; padding: 6px 0; margin-bottom: 8px; }
+  .step-title { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #c96f2e; margin-bottom: 4px; }
+  .node-title { font-size: 21px; color: #7a3c10; margin-bottom: 14px; }
+  .quote-en { background: #fdeeda; border-left: 4px solid #e07b39; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; font-size: 17px; font-weight: 600; color: #5c3410; }
+  .quote-es { background: #fdf6ec; border: 1px solid #f3e2c8; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-size: 15px; color: #6b5138; }
+  .audio-label { font-size: 13px; font-weight: 700; color: #7a3c10; margin: 12px 0 6px; }
   audio { width: 100%; outline: none; margin-bottom: 4px; }
-  .branch-head { font-size: 15px; font-weight: 700; color: #14263f; margin: 18px 0 4px; }
-  .branch-sub { font-size: 13.5px; color: #7a8a9c; margin-bottom: 6px; }
-  .end-box { background: #e6f4ea; border: 1px solid #9fd6ab; border-radius: 10px; padding: 16px; font-size: 17px; font-weight: 700; color: #1e7a34; margin-bottom: 14px; }
-  .ask-box { background: #fdf6e0; border: 1px solid #ecd27a; border-radius: 10px; padding: 16px; font-size: 16px; font-weight: 700; color: #7a5a00; margin-bottom: 14px; }
+  .branch-head { font-size: 15px; font-weight: 700; color: #7a3c10; margin: 18px 0 4px; }
+  .branch-sub { font-size: 13.5px; color: #9a7b5c; margin-bottom: 6px; }
+  .end-box { background: #e9f5e4; border: 1px solid #a8d5a0; border-radius: 12px; padding: 16px; font-size: 17px; font-weight: 700; color: #3f6b3a; margin-bottom: 14px; }
+  .ask-box { background: #fdf3d7; border: 1px solid #f0d48a; border-radius: 12px; padding: 16px; font-size: 16px; font-weight: 700; color: #7a5a00; margin-bottom: 14px; }
   .step-list { list-style: none; }
   .step-list li { margin-bottom: 8px; }
-  .step-list button { display: block; width: 100%; text-align: left; padding: 12px 14px; font-size: 15px; font-weight: 600; color: #14263f; background: #f7f9fc; border: 1px solid #e6ebf1; border-radius: 10px; cursor: pointer; }
-  .step-list button:active { background: #eaf2fb; }
-  .done-badge { float: right; color: #1e7a34; font-weight: 700; }
-  .drop-row { display: flex; gap: 10px; padding: 9px 0; border-bottom: 1px solid #eef1f5; font-size: 15px; }
+  .step-list button { display: block; width: 100%; text-align: left; padding: 12px 14px; font-size: 15px; font-weight: 600; color: #7a3c10; background: #fdf6ec; border: 1px solid #f3e2c8; border-radius: 12px; cursor: pointer; }
+  .step-list button:active { background: #fdeeda; }
+  .done-badge { float: right; color: #3f6b3a; font-weight: 700; }
+  .drop-row { display: flex; gap: 10px; padding: 9px 0; border-bottom: 1px solid #f3e2c8; font-size: 15px; }
   .drop-row:last-child { border-bottom: none; }
-  .drop-price { font-weight: 800; color: #14263f; min-width: 108px; }
-  .drop-desc { color: #44566b; }
-  .note { font-size: 13.5px; color: #44566b; background: #f7f9fc; border-radius: 8px; padding: 10px 12px; margin-top: 12px; }
-  .section-head { font-size: 15px; font-weight: 800; color: #14263f; margin: 22px 0 10px; }
-  footer { text-align: center; color: #7a8a9c; font-size: 12.5px; padding: 0 12px 30px; }
-  .loading { text-align: center; color: #7a8a9c; padding: 40px 0; font-size: 15px; }
+  .drop-price { font-weight: 800; color: #7a3c10; min-width: 108px; }
+  .drop-desc { color: #6b5138; }
+  .note { font-size: 13.5px; color: #6b5138; background: #fdf6ec; border-radius: 10px; padding: 10px 12px; margin-top: 12px; }
+  .section-head { font-size: 16px; font-weight: 800; color: #7a3c10; margin: 22px 0 10px; }
+  footer { text-align: center; color: #9a7b5c; font-size: 12.5px; padding: 0 12px 30px; }
+  .loading { text-align: center; color: #9a7b5c; padding: 40px 0; font-size: 15px; }
 </style>
 </head>
 <body>
@@ -69,6 +70,7 @@
       <span class="stat">Español + inglés</span>
     </div>
     <div class="hint" id="progress">Practicados: 0 de 8</div>
+    <div class="warm">Escucha, repite y practica &mdash; cada caso te deja m&aacute;s cerca de cerrar. &iexcl;T&uacute; puedes!</div>
   </div>
 </header>
 <main>
@@ -136,15 +138,15 @@
   function renderHome() {
     var h = "";
     h += '<section class="card">' +
-      '<div class="case-num">Para empezar</div>' +
-      '<h2>El trial close — la frase que abre todo</h2>' +
-      '<p class="family">Esta es la frase que dices antes de mostrar cualquier precio.</p>' +
+      '<div class="case-num">Para empezar &mdash; con calma y con confianza</div>' +
+      '<h2>El trial close &mdash; la frase que abre todo</h2>' +
+      '<p class="family">Dila con calma y con confianza &mdash; t&uacute; ya la sabes. Va antes de mostrar cualquier precio.</p>' +
       '<div class="quote-en">&ldquo;' + esc(DATA.trial_close.en[0]) + '&rdquo;</div>' +
       '<div class="quote-es">&ldquo;' + esc(DATA.trial_close.es[0]) + '&rdquo;</div>' +
-      audioBlock("▶ Escucha en español", DATA.trial_close.audio_es) +
       audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", DATA.trial_close.audio_en) +
+      audioBlock("▶ Escucha en español", DATA.trial_close.audio_es) +
       '</section>';
-    h += '<div class="section-head">Los 8 casos — toca uno y practica</div>';
+    h += '<div class="section-head">Los 8 casos &mdash; toca uno y &iexcl;a practicar!</div>';
     DATA.cases.forEach(function (c) {
       var done = practiced(c.id) ? '<span class="done-badge">✓ Practicado</span>' : "";
       h += '<section class="card">' +
@@ -152,12 +154,12 @@
         '<h2>' + esc(c.title) + '</h2>' +
         '<p class="family"><b>La familia dice:</b> ' + esc(c.family_es) + '</p>' +
         '<p class="family-en">&ldquo;' + esc(c.family_en) + '&rdquo;</p>' +
-        '<button class="btn" data-go="case:' + c.id + '">Practicar este caso</button>' +
+        '<button class="btn" data-go="case:' + c.id + '">¡A practicar este caso!</button>' +
         '<button class="btn secondary small" data-title-audio="' + esc(c.title_audio) + '">▶ Escuchar el título</button>' +
         '<button class="btn secondary small" data-go="steps:' + c.id + '">Ver los pasos</button>' +
         '</section>';
     });
-    h += '<div class="section-head">La escalera de drops (para después del sí)</div>' +
+    h += '<div class="section-head">La escalera de drops &mdash; tu plan para despu&eacute;s del s&iacute;</div>' +
       '<section class="card">' +
       '<p class="family">' + esc(DATA.drops.note) + '</p>';
     DATA.drops.rungs.forEach(function (r) {
@@ -230,8 +232,8 @@
       if (ask.en) {
         ask.en.forEach(function (q) { h += '<div class="quote-en">&ldquo;' + esc(q) + '&rdquo;</div>'; });
         ask.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
-        h += audioBlock("▶ Escucha en español", ask.audio_es);
         h += audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", ask.audio_en);
+        h += audioBlock("▶ Escucha en español", ask.audio_es);
       }
       h += '<div class="note">Escucha lo que te contestan y elige el paso que sigue.</div>' +
         '<button class="btn" data-go="steps:' + c.id + '">Ver los pasos del caso</button>' +
@@ -251,8 +253,8 @@
     s.en.forEach(function (q) { h += '<div class="quote-en">&ldquo;' + esc(q) + '&rdquo;</div>'; });
     h += '<div class="audio-label">En español — lo que significa</div>';
     s.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
-    h += audioBlock("▶ Escucha en español", s.audio_es);
     h += audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", s.audio_en);
+    h += audioBlock("▶ Escucha en español", s.audio_es);
     if (s.branches && s.branches.length) {
       h += '<div class="branch-head">¿Qué te contesta la familia?</div>' +
         '<div class="branch-sub">Toca lo que te digan y sigue el camino.</div>';
