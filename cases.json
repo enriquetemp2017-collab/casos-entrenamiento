@@ -1,0 +1,1280 @@
+{
+  "app": {
+    "title": "Casos paso a paso",
+    "subtitle": "Qué decir en la mesa, en audio — Sales Manager Training, Westgate Smoky Mountain",
+    "version": "1.0",
+    "date": "2026-11-29",
+    "source": "Guía de casos paso a paso v2 (guia-casos-paso-a-paso.pdf) — frases exactas de Glenn"
+  },
+  "trial_close": {
+    "id": "tc",
+    "title": "El trial close — la frase que abre todo",
+    "note": "Esta es la frase que dices antes de mostrar cualquier precio.",
+    "en": [
+      "If there was a way we could make this fit into your budget, and you could still own everything you've seen today, would you like to become an owner with us today?"
+    ],
+    "es": [
+      "Si hubiera una manera de ajustar esto a su presupuesto, y ustedes pudieran seguir siendo dueños de todo lo que vieron hoy, ¿les gustaría ser dueños con nosotros hoy?"
+    ],
+    "es_audio": "Si hubiera una manera de ajustar esto a su presupuesto, y ustedes pudieran seguir siendo dueños de todo lo que vieron hoy, ¿les gustaría ser dueños con nosotros hoy?",
+    "audio_en": "tc-en.mp3",
+    "audio_es": "tc-es.mp3"
+  },
+  "cases": [
+    {
+      "id": "c1",
+      "n": 1,
+      "title": "\"Necesito investigar\"",
+      "family_en": "I need time to do research.",
+      "family_es": "La familia no confía en el timeshare. Dicen que necesitan investigar.",
+      "intro_es": "Caso uno: la familia no confía en el tiempo compartido. Dicen que necesitan investigar. Esto es lo que tienes que decir.",
+      "intro_audio": "c1-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c1s1",
+          "n": 1,
+          "title": "Paso 1 — La frase para abrir",
+          "en": [
+            "I understand your position, you don't trust the timeshare, but hypothetically, if everything the rep presented worked the way he says it works, and you could do everything he says, and it was within your budget, and it didn't take anything from your projects, your house, your plans, your kids' college, nothing, and it made complete sense — would that be something you would do with us today?"
+          ],
+          "es": [
+            "Entiendo su posición, no confían en el timeshare, pero hipotéticamente, si todo lo que les presentó el rep funcionara como él dice que funciona, y pudieran hacer todo lo que él dice, y estuviera dentro de su presupuesto, y no les quitara nada de sus proyectos, su casa, sus planes, la universidad de sus hijos, nada, y tuviera todo el sentido — ¿sería eso algo que harían con nosotros hoy?"
+          ],
+          "es_audio": "Paso 1. Entiendo su posición, no confían en el tiempo compartido, pero hipotéticamente, si todo lo que les presentó el representante funcionara como él dice que funciona, y pudieran hacer todo lo que él dice, y estuviera dentro de su presupuesto, y no les quitara nada de sus proyectos, su casa, sus planes, la universidad de sus hijos, nada, y tuviera todo el sentido, ¿sería eso algo que harían con nosotros hoy?",
+          "audio_en": "c1s1-en.mp3",
+          "audio_es": "c1s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c1s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c1s2"
+            }
+          ]
+        },
+        {
+          "id": "c1s2",
+          "n": 2,
+          "title": "Paso 2 — Si investigaran y todo funcionara",
+          "en": [
+            "Let's say I gave you time to do your research. And you research, whatever you wanted to research... and it panned out the way that you know Eric said it worked... would you buy it now?"
+          ],
+          "es": [
+            "Digamos que te doy tiempo para investigar. Y investigas lo que quieras investigar... y resulta tal como Eric dijo que funcionaba... ¿lo comprarías ahora?"
+          ],
+          "es_audio": "Paso 2. Digamos que te doy tiempo para investigar. Y investigas lo que quieras investigar, y resulta tal como Eric dijo que funcionaba, ¿lo comprarías ahora?",
+          "audio_en": "c1s2-en.mp3",
+          "audio_es": "c1s2-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c1s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c1ask1"
+            }
+          ]
+        },
+        {
+          "id": "c1s3",
+          "n": 3,
+          "title": "Paso 3 — Recíbelos como dueños nuevos hoy",
+          "en": [
+            "If the program worked the way it said to do then I can welcome y'all as my newest owners today."
+          ],
+          "es": [
+            "Si el programa funcionara como dice, entonces los puedo recibir hoy como mis dueños nuevos."
+          ],
+          "es_audio": "Paso 3. Si el programa funcionara como dice, entonces los puedo recibir hoy como mis dueños nuevos.",
+          "audio_en": "c1s3-en.mp3",
+          "audio_es": "c1s3-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c1end1"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c1s4"
+            }
+          ]
+        },
+        {
+          "id": "c1s4",
+          "n": 4,
+          "title": "Paso 4 — La prueba son los dueños que caminan por el resort",
+          "en": [
+            "All these people not actors that you walk and pass out here... all those are owners."
+          ],
+          "es": [
+            "Toda esta gente no son actores, son gente que pasa por aquí... todos esos son dueños."
+          ],
+          "es_audio": "Paso 4. Toda esta gente no son actores, son gente que pasa por aquí, todos esos son dueños.",
+          "audio_en": "c1s4-en.mp3",
+          "audio_es": "c1s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si quieren preguntarle a un dueño",
+              "target": "end:c1end2"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c1end1": {
+          "text_es": "Ya son dueños hoy: empieza el papeleo."
+        },
+        "c1end2": {
+          "text_es": "Déjalos, nunca les digas que no."
+        }
+      },
+      "asks": {
+        "c1ask1": {
+          "text_es": "Pregúntales por qué no.",
+          "en": [
+            "What part of it do you not want to do it today?"
+          ],
+          "es": [
+            "¿Qué parte de esto no quieres hacer hoy?"
+          ],
+          "es_audio": "Pregúntales por qué no. ¿Qué parte de esto no quieres hacer hoy?",
+          "audio_en": "c1ask1-en.mp3",
+          "audio_es": "c1ask1-es.mp3"
+        }
+      },
+      "title_audio": "c1-title-es.mp3"
+    },
+    {
+      "id": "c2",
+      "n": 2,
+      "title": "\"Solo quiero pensarlo\" / \"No hoy\"",
+      "family_en": "I just want to think about it.",
+      "family_es": "La familia solo quiere pensarlo. No quiere decidir hoy.",
+      "intro_es": "Caso dos: la familia solo quiere pensarlo, no quiere decidir hoy. Esto es lo que tienes que decir.",
+      "intro_audio": "c2-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c2s1",
+          "n": 1,
+          "title": "Paso 1 — Respeta el \"pensarlo\"",
+          "en": [
+            "I totally respect you for that."
+          ],
+          "es": [
+            "Te respeto totalmente por eso."
+          ],
+          "es_audio": "Paso 1. Te respeto totalmente por eso.",
+          "audio_en": "c2s1-en.mp3",
+          "audio_es": "c2s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c2s2"
+            }
+          ]
+        },
+        {
+          "id": "c2s2",
+          "n": 2,
+          "title": "Paso 2 — Aísla el problema",
+          "en": [
+            "What part of it do you not want to do it today?"
+          ],
+          "es": [
+            "¿Qué parte de esto no quieres hacer hoy?"
+          ],
+          "es_audio": "Paso 2. ¿Qué parte de esto no quieres hacer hoy?",
+          "audio_en": "c2s2-en.mp3",
+          "audio_es": "c2s2-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es el dinero",
+              "target": "c2s3"
+            },
+            {
+              "label": "Dicen que no es el dinero",
+              "target": "c2s4"
+            }
+          ]
+        },
+        {
+          "id": "c2s3",
+          "n": 3,
+          "title": "Paso 3 — ¿Es algo que quieres o que no quieres?",
+          "en": [
+            "Is it something that you want or you don't want? Forget about the money part."
+          ],
+          "es": [
+            "¿Es algo que quieres o que no quieres? Olvídate de la parte del dinero."
+          ],
+          "es_audio": "Paso 3. ¿Es algo que quieres o que no quieres? Olvídate de la parte del dinero.",
+          "audio_en": "c2s3-en.mp3",
+          "audio_es": "c2s3-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí lo quieren",
+              "target": "c2s4"
+            },
+            {
+              "label": "Dicen que no lo quieren",
+              "target": "c2s5"
+            }
+          ]
+        },
+        {
+          "id": "c2s4",
+          "n": 4,
+          "title": "Paso 4 — Nómbralo: es el momento",
+          "en": [
+            "That's it. That's all it is. Timing."
+          ],
+          "es": [
+            "Eso es. Eso es todo lo que es. El momento."
+          ],
+          "es_audio": "Paso 4. Eso es. Eso es todo lo que es. El momento.",
+          "audio_en": "c2s4-en.mp3",
+          "audio_es": "c2s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí, es el momento",
+              "target": "c2s5"
+            }
+          ]
+        },
+        {
+          "id": "c2s5",
+          "n": 5,
+          "title": "Paso 5 — ¿Cuándo sería mejor momento? ¿Qué cambiaría?",
+          "en": [
+            "So what do you think will be a better time to do this?",
+            "What would change?"
+          ],
+          "es": [
+            "Entonces, ¿cuándo crees que sería mejor momento para hacer esto?",
+            "¿Qué cambiaría?"
+          ],
+          "es_audio": "Paso 5. Entonces, ¿cuándo crees que sería mejor momento para hacer esto? ¿Qué cambiaría?",
+          "audio_en": "c2s5-en.mp3",
+          "audio_es": "c2s5-es.mp3",
+          "branches": [
+            {
+              "label": "Te dicen cuándo",
+              "target": "c2s8"
+            },
+            {
+              "label": "Te dicen qué cambiaría",
+              "target": "end:c2end1"
+            }
+          ]
+        },
+        {
+          "id": "c2s6",
+          "n": 6,
+          "title": "Paso 6 — El giro de los 10 años",
+          "en": [
+            "You've been doing it for 10 years, and that's a commitment. You're just doing it one way, and I'm asking you to do it another.",
+            "If you committed 10 years ago... the next 6 years would have been free, because you'd have paid this off in 4 to 5 years. Would that put you in a better financial position?"
+          ],
+          "es": [
+            "Llevas haciéndolo 10 años, y eso es un compromiso. Solo lo estás haciendo de una manera, y yo te estoy pidiendo que lo hagas de otra.",
+            "Si te hubieras comprometido hace 10 años... los próximos 6 años hubieran sido gratis, porque ya lo hubieras pagado en 4 o 5 años. ¿Eso te pondría en mejor posición financiera?"
+          ],
+          "es_audio": "Paso 6. Llevas haciéndolo 10 años, y eso es un compromiso. Solo lo estás haciendo de una manera, y yo te estoy pidiendo que lo hagas de otra. Si te hubieras comprometido hace 10 años, los próximos 6 años hubieran sido gratis, porque ya lo hubieras pagado en 4 o 5 años. ¿Eso te pondría en mejor posición financiera?",
+          "audio_en": "c2s6-en.mp3",
+          "audio_es": "c2s6-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c2end2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c2s7"
+            }
+          ]
+        },
+        {
+          "id": "c2s7",
+          "n": 7,
+          "title": "Paso 7 — Lo que pierden si vuelven en 2027",
+          "en": [
+            "If you guys were to come back in in 2027, you would lose a lot of, like, your getaways, your exchanges, your cruises.",
+            "If you were willing to do something like this, sir, when would be the best time to do it?"
+          ],
+          "es": [
+            "Si ustedes volvieran en 2027, perderían mucho, como sus getaways, sus intercambios, sus cruceros.",
+            "Si estuvieras dispuesto a hacer algo así, señor, ¿cuándo sería el mejor momento para hacerlo?"
+          ],
+          "es_audio": "Paso 7. Si ustedes volvieran en 2027, perderían mucho, como sus escapadas, sus intercambios, sus cruceros. Si estuvieras dispuesto a hacer algo así, señor, ¿cuándo sería el mejor momento para hacerlo?",
+          "audio_en": "c2s7-en.mp3",
+          "audio_es": "c2s7-es.mp3",
+          "branches": [
+            {
+              "label": "Te dicen cuándo",
+              "target": "c2s8"
+            },
+            {
+              "label": "Dicen que el dinero no es problema",
+              "target": "c2s5"
+            }
+          ]
+        },
+        {
+          "id": "c2s8",
+          "n": 8,
+          "title": "Paso 8 — El cierre de tiempo",
+          "en": [
+            "If the business loans are already closed, would this be something that you would have done today?"
+          ],
+          "es": [
+            "Si los préstamos del negocio ya estuvieran cerrados, ¿esto sería algo que habrías hecho hoy?"
+          ],
+          "es_audio": "Paso 8. Si los préstamos del negocio ya estuvieran cerrados, ¿esto sería algo que habrías hecho hoy?",
+          "audio_en": "c2s8-en.mp3",
+          "audio_es": "c2s8-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c2end3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c2s5"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c2end1": {
+          "text_es": "Eso es lo que los detiene: trabaja eso."
+        },
+        "c2end2": {
+          "text_es": "Cierra con el precio."
+        },
+        "c2end3": {
+          "text_es": "Ya tienes el sí: sigue al descuento."
+        }
+      },
+      "asks": {},
+      "title_audio": "c2-title-es.mp3"
+    },
+    {
+      "id": "c3",
+      "n": 3,
+      "title": "Mala experiencia (River Terrace)",
+      "family_en": "They put us in a horrible room at River Terrace.",
+      "family_es": "Les pusieron un cuarto horrible en River Terrace por una reserva de tercero; están furiosos.",
+      "intro_es": "Caso tres: mala experiencia. Les pusieron un cuarto horrible en River Terrace y están furiosos. Esto es lo que tienes que decir.",
+      "intro_audio": "c3-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c3s1",
+          "n": 1,
+          "title": "Paso 1 — Pide el turnover aunque estén enojados",
+          "en": [
+            "Glenn, how can I help you?",
+            "Is that pretty accurate?"
+          ],
+          "es": [
+            "Glenn, ¿cómo te puedo ayudar?",
+            "¿Eso es más o menos correcto?"
+          ],
+          "es_audio": "Paso 1. Glenn, ¿cómo te puedo ayudar? ¿Eso es más o menos correcto?",
+          "audio_en": "c3s1-en.mp3",
+          "audio_es": "c3s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí, es correcto",
+              "target": "c3s2"
+            }
+          ]
+        },
+        {
+          "id": "c3s2",
+          "n": 2,
+          "title": "Paso 2 — Discúlpate primero. No te defiendas.",
+          "en": [
+            "Let me say right off the bat. I apologize for, you know, some of the things that was said to you. What was done to you, I apologize for that."
+          ],
+          "es": [
+            "Déjame decirlo desde el principio. Me disculpo por algunas de las cosas que te dijeron. Por lo que te hicieron, me disculpo por eso."
+          ],
+          "es_audio": "Paso 2. Déjame decirlo desde el principio. Me disculpo por algunas de las cosas que te dijeron. Por lo que te hicieron, me disculpo por eso.",
+          "audio_en": "c3s2-en.mp3",
+          "audio_es": "c3s2-es.mp3",
+          "branches": [
+            {
+              "label": "Si aceptan la disculpa",
+              "target": "c3s3"
+            }
+          ]
+        },
+        {
+          "id": "c3s3",
+          "n": 3,
+          "title": "Paso 3 — La pregunta del 1 al 10",
+          "en": [
+            "Well, what'd you give him on the scale from 1 to 10?"
+          ],
+          "es": [
+            "Bueno, ¿qué le pondrías en la escala del 1 al 10?"
+          ],
+          "es_audio": "Paso 3. Bueno, ¿qué le pondrías en la escala del 1 al 10?",
+          "audio_en": "c3s3-en.mp3",
+          "audio_es": "c3s3-es.mp3",
+          "branches": [
+            {
+              "label": "Le ponen 10 a Glenn",
+              "target": "c3s4"
+            },
+            {
+              "label": "Le ponen menos de 10",
+              "target": "ask:c3ask1"
+            }
+          ]
+        },
+        {
+          "id": "c3s4",
+          "n": 4,
+          "title": "Paso 4 — Borra la mala experiencia",
+          "en": [
+            "Let's say that experience has never happened. OK. What Glenn showed you today? What do you think about that?"
+          ],
+          "es": [
+            "Digamos que esa experiencia nunca pasó. OK. ¿Qué les pareció lo que Glenn les enseñó hoy? ¿Qué piensan de eso?"
+          ],
+          "es_audio": "Paso 4. Digamos que esa experiencia nunca pasó. ¿Qué les pareció lo que Glenn les enseñó hoy? ¿Qué piensan de eso?",
+          "audio_en": "c3s4-en.mp3",
+          "audio_es": "c3s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que les gustó lo de hoy",
+              "target": "c3s5"
+            }
+          ]
+        },
+        {
+          "id": "c3s5",
+          "n": 5,
+          "title": "Paso 5 — River Terrace: el contrato se acaba",
+          "en": [
+            "Our contract ends with them at the end of this year. And we're not going to renew them.",
+            "Their standard started falling lower and lower to the point where we said, y'all not a good representation of us."
+          ],
+          "es": [
+            "Nuestro contrato con ellos se acaba a fin de este año. Y no lo vamos a renovar.",
+            "Su estándar empezó a bajar más y más, hasta el punto en que dijimos: ustedes no son una buena representación de nosotros."
+          ],
+          "es_audio": "Paso 5. Nuestro contrato con ellos se acaba a fin de este año. Y no lo vamos a renovar. Su estándar empezó a bajar más y más, hasta el punto en que dijimos: ustedes no son una buena representación de nosotros.",
+          "audio_en": "c3s5-en.mp3",
+          "audio_es": "c3s5-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c3s6"
+            }
+          ]
+        },
+        {
+          "id": "c3s6",
+          "n": 6,
+          "title": "Paso 6 — Por eso puedes mostrar inventario de dueños",
+          "en": [
+            "Until the end of the year, I'm going to allow you to show this inventory, owner inventory."
+          ],
+          "es": [
+            "Hasta fin de año, te voy a permitir mostrar este inventario, inventario de dueños."
+          ],
+          "es_audio": "Paso 6. Hasta fin de año, te voy a permitir mostrar este inventario, inventario de dueños.",
+          "audio_en": "c3s6-en.mp3",
+          "audio_es": "c3s6-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c3s7"
+            }
+          ]
+        },
+        {
+          "id": "c3s7",
+          "n": 7,
+          "title": "Paso 7 — La concesión que te da permiso de mostrar el precio",
+          "en": [
+            "I wouldn't blame you if you didn't buy it, just for the experience you had. But I don't feel like I would be doing you due diligence if I just didn't show you what I got here as far as price wise."
+          ],
+          "es": [
+            "No te culparía si no lo compraras, solo por la experiencia que tuviste. Pero no sentiría que estoy haciendo bien mi trabajo si no te mostrara lo que tengo aquí en precio."
+          ],
+          "es_audio": "Paso 7. No te culparía si no lo compraras, solo por la experiencia que tuviste. Pero no sentiría que estoy haciendo bien mi trabajo si no te mostrara lo que tengo aquí en precio.",
+          "audio_en": "c3s7-en.mp3",
+          "audio_es": "c3s7-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c3end1"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c3s4"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c3end1": {
+          "text_es": "Muestra el precio."
+        }
+      },
+      "asks": {
+        "c3ask1": {
+          "text_es": "Pregúntales qué le faltó para el 10."
+        }
+      },
+      "title_audio": "c3-title-es.mp3"
+    },
+    {
+      "id": "c4",
+      "n": 4,
+      "title": "No les alcanza / el enganche",
+      "family_en": "If it wasn't for the down payment, we will do it today.",
+      "family_es": "Si no fuera por el enganche, lo haríamos hoy.",
+      "intro_es": "Caso cuatro: no les alcanza el enganche. Dicen que si no fuera por el enganche, lo harían hoy. Esto es lo que tienes que decir.",
+      "intro_audio": "c4-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c4s1",
+          "n": 1,
+          "title": "Paso 1 — Tú dices cuánto necesitas",
+          "en": [
+            "So I'm going to need, at least half of this today."
+          ],
+          "es": [
+            "Entonces: voy a necesitar por lo menos la mitad de esto hoy."
+          ],
+          "es_audio": "Paso 1. Entonces: voy a necesitar por lo menos la mitad de esto hoy.",
+          "audio_en": "c4s1-en.mp3",
+          "audio_es": "c4s1-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí pueden dejar la mitad",
+              "target": "c4s3"
+            },
+            {
+              "label": "Dicen que no llegan a la mitad",
+              "target": "c4s4"
+            }
+          ]
+        },
+        {
+          "id": "c4s2",
+          "n": 2,
+          "title": "Paso 2 — No sueltes el enganche al primer \"¿qué me puedes hacer?\"",
+          "en": [
+            "Well nothing sir. I mean sir sir. This is a four-bedroom at the top of the mountain our presidential. We need that four-down payment."
+          ],
+          "es": [
+            "Pues nada, señor. Esto es un cuatro cuartos en el tope de la montaña, nuestro presidencial. Necesitamos ese enganche completo."
+          ],
+          "es_audio": "Paso 2. Pues nada, señor. Esto es un cuatro cuartos en el tope de la montaña, nuestro presidencial. Necesitamos ese enganche completo.",
+          "audio_en": "c4s2-en.mp3",
+          "audio_es": "c4s2-es.mp3",
+          "branches": [
+            {
+              "label": "Insisten en que les hagas algo en el enganche",
+              "target": "c4s3"
+            }
+          ]
+        },
+        {
+          "id": "c4s3",
+          "n": 3,
+          "title": "Paso 3 — Pide el dinero",
+          "en": [
+            "How will you be handling the down payment today, cash, check, credit card, or a combination of all 3?"
+          ],
+          "es": [
+            "¿Cómo van a manejar el enganche hoy: efectivo, cheque, tarjeta de crédito, o una combinación de los tres?"
+          ],
+          "es_audio": "Paso 3. ¿Cómo van a manejar el enganche hoy: efectivo, cheque, tarjeta de crédito, o una combinación de los tres?",
+          "audio_en": "c4s3-en.mp3",
+          "audio_es": "c4s3-es.mp3",
+          "branches": [
+            {
+              "label": "Tienen el enganche completo",
+              "target": "end:c4end1"
+            },
+            {
+              "label": "No llegan a la mitad",
+              "target": "c4s4"
+            }
+          ]
+        },
+        {
+          "id": "c4s4",
+          "n": 4,
+          "title": "Paso 4 — Plan A: la tarjeta Westgate Mastercard",
+          "en": [
+            "We allow them to go ahead and put the down payment. So, they ain't got to come up with money today. It gives them like six months to pay.",
+            "I will go ahead and ask my boss up to waive your $450 closing right here, just for trying for the car.",
+            "Plan A is the card."
+          ],
+          "es": [
+            "Les permitimos poner el enganche. Así no tienen que sacar dinero hoy. Les da como seis meses para pagar.",
+            "Voy a pedirle a mi jefe que les quite el cierre de $450 aquí mismo, solo por intentar la tarjeta.",
+            "El Plan A es la tarjeta."
+          ],
+          "es_audio": "Paso 4. Les permitimos poner el enganche. Así no tienen que sacar dinero hoy. Les da como seis meses para pagar. Voy a pedirle a mi jefe que les quite el cierre de cuatrocientos cincuenta dólares aquí mismo, solo por intentar la tarjeta. El Plan A es la tarjeta.",
+          "audio_en": "c4s4-en.mp3",
+          "audio_es": "c4s4-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí a la tarjeta",
+              "target": "end:c4end2"
+            },
+            {
+              "label": "Dicen que no a la tarjeta",
+              "target": "c4s5"
+            }
+          ]
+        },
+        {
+          "id": "c4s5",
+          "n": 5,
+          "title": "Paso 5 — Plan B: la mitad hoy, el resto en dos semanas",
+          "en": [
+            "You leave me that half today, because you said y'all probably can to do that. And I'm going to need the rest in two weeks.",
+            "For do we pender, you always say two weeks. I'll start with two weeks. Because I can know, I try not to do a pender pass. If I can help it, pass two months. Maybe three at the most.",
+            "Just curious, sir. What time was you thinking about getting to me?",
+            "I'm supposed to get it all today. I'm extending to weeks.",
+            "You're setting up with a Christmas present she can use for the rest of life for $1,205 that I need in two weeks."
+          ],
+          "es": [
+            "Me dejan esa mitad hoy, porque dijeron que probablemente sí pueden hacer eso. Y voy a necesitar el resto en dos semanas.",
+            "Para el pender, siempre dices dos semanas. Empiezo con dos semanas. Trato de no hacer un pender que pase de dos meses. Tres como máximo.",
+            "Solo por curiosidad, señor, ¿en cuánto tiempo pensaba dármelo?",
+            "Se supone que debo cobrarlo todo hoy. Te estoy extendiendo a semanas.",
+            "Le estás preparando un regalo de Navidad que puede usar por el resto de su vida por $1,205 que necesito en dos semanas."
+          ],
+          "es_audio": "Paso 5. Me dejan esa mitad hoy, porque dijeron que probablemente sí pueden hacer eso. Y voy a necesitar el resto en dos semanas. Para el pender, siempre dices dos semanas. Empiezo con dos semanas. Trato de no hacer un pender que pase de dos meses. Tres como máximo. Solo por curiosidad, señor, ¿en cuánto tiempo pensaba dármelo? Se supone que debo cobrarlo todo hoy. Te estoy extendiendo a semanas. Le estás preparando un regalo de Navidad que puede usar por el resto de su vida por mil doscientos cinco dólares que necesito en dos semanas.",
+          "audio_en": "c4s5-en.mp3",
+          "audio_es": "c4s5-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí a las dos semanas",
+              "target": "c4s6"
+            },
+            {
+              "label": "Piden más de dos semanas",
+              "target": "c4s6"
+            }
+          ]
+        },
+        {
+          "id": "c4s6",
+          "n": 6,
+          "title": "Paso 6 — El sí confirmado antes de subir al jefe",
+          "en": [
+            "Before I go up there and ask Lynn, my boss, is this something you want to do? I need to know if he says yes, are we good?"
+          ],
+          "es": [
+            "Antes de subir a preguntarle a Lynn, mi jefa, ¿esto es algo que quieren hacer? Necesito saber: si él dice que sí, ¿estamos bien?"
+          ],
+          "es_audio": "Paso 6. Antes de subir a preguntarle a Lynn, mi jefa, ¿esto es algo que quieren hacer? Necesito saber: si él dice que sí, ¿estamos bien?",
+          "audio_en": "c4s6-en.mp3",
+          "audio_es": "c4s6-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c4end3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c4s5"
+            }
+          ]
+        },
+        {
+          "id": "c4s7",
+          "n": 7,
+          "title": "Paso 7 — El trade-in y los números del $76,900",
+          "en": [
+            "Most of the time the owners left a balance behind... what is that balance we call these trade-in balance... we only have like 48 hours to show up before we have to put it back in a regular inventory.",
+            "You have to wait until January 1st of 27.",
+            "Every bedroom represent one week so you going to have four weeks right.",
+            "Only 76.9... this is the best value that you can get for the price if you compare these with this one bedroom it's only 10 grand more... if you compare this with the two bedrooms it's like 20 thousand less... if you compare these with the three bedrooms it's 90 thousand less but this is not for three bedrooms two bedrooms or one bedroom these are four bedrooms in the top of the mountain.",
+            "I want this thing to be a blessing not a burden... get your feet wet over to this two-bedroom... you can upgrade to this four-bedroom."
+          ],
+          "es": [
+            "La mayoría de las veces los dueños dejan un saldo pendiente... ¿cómo se llama ese saldo? Lo llamamos saldo de trade-in... solo tenemos como 48 horas para mostrarlo antes de tener que devolverlo al inventario regular.",
+            "Tienen que esperar hasta el 1 de enero del 27.",
+            "Cada cuarto representa una semana, así que van a tener cuatro semanas, ¿verdad?",
+            "Solo 76.9... este es el mejor valor que puedes conseguir por el precio, si lo comparas con el de un cuarto es solo 10 mil más... si lo comparas con el de dos cuartos es como 20 mil menos... si lo comparas con el de tres cuartos es 90 mil menos, pero esto no es para tres cuartos, ni dos, ni uno, estos son cuatro cuartos en el tope de la montaña.",
+            "Quiero que esto sea una bendición, no una carga... empieza con este de dos cuartos... y puedes subir a este de cuatro cuartos."
+          ],
+          "es_audio": "Paso 7. La mayoría de las veces los dueños dejan un saldo pendiente. ¿Cómo se llama ese saldo? Lo llamamos saldo de intercambio. Solo tenemos como 48 horas para mostrarlo antes de tener que devolverlo al inventario regular. Tienen que esperar hasta el 1 de enero del 27. Cada cuarto representa una semana, así que van a tener cuatro semanas, ¿verdad? Solo setenta y seis mil novecientos. Este es el mejor valor que puedes conseguir por el precio, si lo comparas con el de un cuarto es solo 10 mil más, si lo comparas con el de dos cuartos es como 20 mil menos, si lo comparas con el de tres cuartos es 90 mil menos, pero esto no es para tres cuartos, ni dos, ni uno, estos son cuatro cuartos en el tope de la montaña. Quiero que esto sea una bendición, no una carga. Empieza con este de dos cuartos, y puedes subir a este de cuatro cuartos.",
+          "audio_en": "c4s7-en.mp3",
+          "audio_es": "c4s7-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que el 76.9 es mucho",
+              "target": "end:c4end4"
+            },
+            {
+              "label": "La mensualidad del 46.9 ya les queda alta",
+              "target": "end:c4end5"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c4end1": {
+          "text_es": "Pide su tarjeta y su identificación y empieza el papeleo."
+        },
+        "c4end2": {
+          "text_es": "Pide la tarjeta y empieza el proceso."
+        },
+        "c4end3": {
+          "text_es": "Sube a preguntarle a Lynn."
+        },
+        "c4end4": {
+          "text_es": "Baja al siguiente drop: $46,900 HIHI."
+        },
+        "c4end5": {
+          "text_es": "Baja al $36,900 de dos cuartos."
+        }
+      },
+      "asks": {},
+      "title_audio": "c4-title-es.mp3"
+    },
+    {
+      "id": "c5",
+      "n": 5,
+      "title": "Están comprando casa",
+      "family_en": "That's what's killing it right now.",
+      "family_es": "Eso es lo que lo está matando ahorita: el pago de la casa.",
+      "intro_es": "Caso cinco: están comprando casa y el pago de la casa es lo que los detiene. Esto es lo que tienes que decir.",
+      "intro_audio": "c5-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c5s1",
+          "n": 1,
+          "title": "Paso 1 — El Flex: la mitad de precio, cada dos años",
+          "en": [
+            "We have something called Flex program.",
+            "You can split it in half weeks. And the week that you don't use, you can roll over to the next year.",
+            "The other thing that is really good about this is the maintenance fees and taxes. It's only every other year.",
+            "By doing the flex program, it goes down to $13,700."
+          ],
+          "es": [
+            "Tenemos algo que se llama programa Flex.",
+            "Pueden dividirlo en medias semanas. Y la semana que no usen, la pueden pasar al año siguiente.",
+            "La otra cosa que es muy buena de esto es que las cuotas de mantenimiento y los impuestos son solo cada dos años.",
+            "Con el programa Flex, baja a $13,700."
+          ],
+          "es_audio": "Paso 1. Tenemos algo que se llama programa Flex. Pueden dividirlo en medias semanas. Y la semana que no usen, la pueden pasar al año siguiente. La otra cosa que es muy buena de esto es que las cuotas de mantenimiento y los impuestos son solo cada dos años. Con el programa Flex, baja a trece mil setecientos dólares.",
+          "audio_en": "c5s1-en.mp3",
+          "audio_es": "c5s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c5s2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c5ask1"
+            }
+          ]
+        },
+        {
+          "id": "c5s2",
+          "n": 2,
+          "title": "Paso 2 — Nada hoy, 90 días igual que efectivo",
+          "en": [
+            "What I'm saying is, if it was something where you didn't have to put that down today and your monthly payment, how do you feel about that?",
+            "So we give it 90 days, same as cash. So you can take the 90 days and go get it in finance to make it happen.",
+            "You don't want anything to go against your debt ratio.",
+            "Because the reason why we don't report... because we are the bank. So we do the in-house finance here.",
+            "Let's go in and see if we can start the process and work with it."
+          ],
+          "es": [
+            "Lo que te estoy diciendo es: si fuera algo en lo que no tuvieras que poner ese enganche hoy, ni el pago mensual, ¿cómo te sentirías con eso?",
+            "Te damos 90 días, igual que efectivo. Así puedes tomar los 90 días e ir a financiarlo para que se haga.",
+            "No quieres que nada vaya en contra de tu índice de deuda.",
+            "Porque la razón por la que no lo reportamos... es porque nosotros somos el banco. Hacemos el financiamiento interno aquí.",
+            "Vamos a ver si podemos empezar el proceso y trabajar con eso."
+          ],
+          "es_audio": "Paso 2. Lo que te estoy diciendo es: si fuera algo en lo que no tuvieras que poner ese enganche hoy, ni el pago mensual, ¿cómo te sentirías con eso? Te damos 90 días, igual que efectivo. Así puedes tomar los 90 días e ir a financiarlo para que se haga. No quieres que nada vaya en contra de tu índice de deuda. Porque la razón por la que no lo reportamos es porque nosotros somos el banco. Hacemos el financiamiento interno aquí. Vamos a ver si podemos empezar el proceso y trabajar con eso.",
+          "audio_en": "c5s2-en.mp3",
+          "audio_es": "c5s2-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c5end1"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c5ask1"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c5end1": {
+          "text_es": "Empieza el proceso con ellos hoy."
+        }
+      },
+      "asks": {
+        "c5ask1": {
+          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?"
+        }
+      },
+      "title_audio": "c5-title-es.mp3"
+    },
+    {
+      "id": "c6",
+      "n": 6,
+      "title": "El veterano con PTSD / no le gustan las multitudes",
+      "family_en": "I don't like being around a lot of people.",
+      "family_es": "No le gusta estar rodeado de mucha gente; el PTSD se le activa; no ve cómo esto le beneficiaría. La esposa vacaciona sola.",
+      "intro_es": "Caso seis: el veterano con estrés postraumático. No le gustan las multitudes y no ve cómo esto le beneficiaría. Esto es lo que tienes que decir.",
+      "intro_audio": "c6-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c6s1",
+          "n": 1,
+          "title": "Paso 1 — Valida: no tiene nada de malo",
+          "en": [
+            "So like, in your case, you don't like to be around a lot of people like this. There's nothing wrong with that."
+          ],
+          "es": [
+            "En tu caso, no te gusta estar rodeado de mucha gente así. No tiene nada de malo."
+          ],
+          "es_audio": "Paso 1. En tu caso, no te gusta estar rodeado de mucha gente así. No tiene nada de malo.",
+          "audio_en": "c6s1-en.mp3",
+          "audio_es": "c6s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c6s2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c6ask1"
+            }
+          ]
+        },
+        {
+          "id": "c6s2",
+          "n": 2,
+          "title": "Paso 2 — El redirect: no es para un solo tipo de persona",
+          "en": [
+            "Because there's over 2,500 to 3,000 places that you can choose from that, you know, I'm sure some of them are not gonna have all of these kids, that's why people bind it is, because it's not made for one type of person.",
+            "There's something to fit everybody in what they do.",
+            "Maybe you don't wanna be around a bunch of people, you just want the long time with your wife.",
+            "And that's where you can go look to the interval book that Eric talked about, find you somewhere you wanna go, and put in the vacation there."
+          ],
+          "es": [
+            "Porque hay más de 2,500 a 3,000 lugares entre los que puedes elegir, y estoy seguro de que algunos de ellos no van a tener toda esta gente, por eso la gente lo compra, porque no está hecho para un solo tipo de persona.",
+            "Hay algo para todos en lo que hacen.",
+            "Quizás no quieres estar rodeado de un montón de gente, solo quieres pasar tiempo con tu esposa.",
+            "Y ahí es donde puedes mirar el libro de Interval del que habló Eric, encontrar un lugar a donde quieras ir, y poner las vacaciones ahí."
+          ],
+          "es_audio": "Paso 2. Porque hay más de 2,500 a 3,000 lugares entre los que puedes elegir, y estoy seguro de que algunos de ellos no van a tener toda esta gente, por eso la gente lo compra, porque no está hecho para un solo tipo de persona. Hay algo para todos en lo que hacen. Quizás no quieres estar rodeado de un montón de gente, solo quieres pasar tiempo con tu esposa. Y ahí es donde puedes mirar el libro de Interval del que habló Eric, encontrar un lugar a donde quieras ir, y poner las vacaciones ahí.",
+          "audio_en": "c6s2-en.mp3",
+          "audio_es": "c6s2-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c6s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c6ask1"
+            }
+          ]
+        },
+        {
+          "id": "c6s3",
+          "n": 3,
+          "title": "Paso 3 — El cierre condicional",
+          "en": [
+            "So my point is, if I could find something that, you know, that's in the budget range, and then allows you to go anywhere you wanna go with the type of accommodations that you like, do you feel like it would be a benefit?"
+          ],
+          "es": [
+            "Mi punto es: si pudiera encontrar algo que esté dentro del rango de su presupuesto, y que le permita ir a donde quiera ir, con el tipo de alojamiento que le gusta, ¿siente que sería un beneficio?"
+          ],
+          "es_audio": "Paso 3. Mi punto es: si pudiera encontrar algo que esté dentro del rango de su presupuesto, y que le permita ir a donde quiera ir, con el tipo de alojamiento que le gusta, ¿siente que sería un beneficio?",
+          "audio_en": "c6s3-en.mp3",
+          "audio_es": "c6s3-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c6end1"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c6ask2"
+            }
+          ]
+        },
+        {
+          "id": "c6s4",
+          "n": 4,
+          "title": "Paso 4 — El reintento de Eric",
+          "en": [
+            "This program is made for different kinds of people... People like me too, I prefer to spend time with my family and not crowly and not loud. This program allows you to choose between some other different places, but great places, like you and your wife wants to go, but you can pick the place you want anytime, and the place you want to be without any kind of these noises of people around."
+          ],
+          "es": [
+            "Este programa está hecho para diferentes tipos de personas... Gente como yo también, yo prefiero pasar tiempo con mi familia, sin multitudes y sin ruido. Este programa te permite elegir entre otros lugares diferentes, pero lugares buenos, como los que tú y tu esposa quieren ir, y puedes elegir el lugar que quieras en cualquier momento, y el lugar donde quieres estar sin ningún tipo de estos ruidos de gente alrededor."
+          ],
+          "es_audio": "Paso 4. Este programa está hecho para diferentes tipos de personas. Gente como yo también, yo prefiero pasar tiempo con mi familia, sin multitudes y sin ruido. Este programa te permite elegir entre otros lugares diferentes, pero lugares buenos, como los que tú y tu esposa quieren ir, y puedes elegir el lugar que quieras en cualquier momento, y el lugar donde quieres estar sin ningún tipo de estos ruidos de gente alrededor.",
+          "audio_en": "c6s4-en.mp3",
+          "audio_es": "c6s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c6s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c6ask1"
+            }
+          ]
+        },
+        {
+          "id": "c6s5",
+          "n": 5,
+          "title": "Paso 5 — River Terrace: como dueño, nunca te quedas ahí",
+          "en": [
+            "This year it's going to be the end of the lease... This is not part of west gate. We don't own that.",
+            "The owners, this is owners orientated resort. We always have a space for the owners.",
+            "That means if I'm an owner, I'm going to be there. Never."
+          ],
+          "es": [
+            "Este año se va a acabar el contrato... Esto no es parte de Westgate. Eso no es nuestro.",
+            "Los dueños, este es un resort orientado a los dueños. Siempre tenemos un espacio para los dueños.",
+            "Eso significa que si soy dueño, voy a estar ahí. Nunca."
+          ],
+          "es_audio": "Paso 5. Este año se va a acabar el contrato. Esto no es parte de Westgate. Eso no es nuestro. Los dueños, este es un resort orientado a los dueños. Siempre tenemos un espacio para los dueños. Eso significa que si soy dueño, voy a estar ahí. Nunca.",
+          "audio_en": "c6s5-en.mp3",
+          "audio_es": "c6s5-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c6s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c6ask1"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c6end1": {
+          "text_es": "Presenta el precio que encaja: Flex $13,700 cada dos años, $247 al mes, 90 días igual que efectivo, nada hoy."
+        }
+      },
+      "asks": {
+        "c6ask1": {
+          "text_es": "Pregúntales por qué: ¿qué es lo que los detiene?"
+        },
+        "c6ask2": {
+          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?"
+        }
+      },
+      "title_audio": "c6-title-es.mp3"
+    },
+    {
+      "id": "c7",
+      "n": 7,
+      "title": "Uno de la pareja quiere y el otro no",
+      "family_en": "I just can't see the justification.",
+      "family_es": "El esposo trabaja todo el tiempo, casi nunca vacaciona, y dice que por ese dinero no se justifica comprar esto. La esposa sí quiere.",
+      "intro_es": "Caso siete: uno de la pareja quiere y el otro no. El esposo dice que no se justifica. Esto es lo que tienes que decir.",
+      "intro_audio": "c7-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c7s1",
+          "n": 1,
+          "title": "Paso 1 — El cierre que cubre uso Y dinero juntos",
+          "en": [
+            "If I had something that was justifiable for you guys, y'all feel like you would have bought it today. If it was justifiable.",
+            "If I were to show you something that was justifiable, do you feel like you would have done some like this today for the same amount of usage?"
+          ],
+          "es": [
+            "Si tuviera algo que fuera justificable para ustedes, ¿sienten que lo habrían comprado hoy? Si fuera justificable.",
+            "Si les mostrara algo que fuera justificable, ¿sienten que habrían hecho algo así hoy, por la misma cantidad de uso?"
+          ],
+          "es_audio": "Paso 1. Si tuviera algo que fuera justificable para ustedes, ¿sienten que lo habrían comprado hoy? Si fuera justificable. Si les mostrara algo que fuera justificable, ¿sienten que habrían hecho algo así hoy, por la misma cantidad de uso?",
+          "audio_en": "c7s1-en.mp3",
+          "audio_es": "c7s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c7s2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c7ask1"
+            }
+          ]
+        },
+        {
+          "id": "c7s2",
+          "n": 2,
+          "title": "Paso 2 — La curva del Mercedes",
+          "en": [
+            "So if I can show you something that didn't take away from your Mercedes."
+          ],
+          "es": [
+            "Entonces, si te puedo mostrar algo que no te quitara tu Mercedes."
+          ],
+          "es_audio": "Paso 2. Entonces, si te puedo mostrar algo que no te quitara tu Mercedes.",
+          "audio_en": "c7s2-en.mp3",
+          "audio_es": "c7s2-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c7s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c7ask1"
+            }
+          ]
+        },
+        {
+          "id": "c7s3",
+          "n": 3,
+          "title": "Paso 3 — Antes de dejarlos hablar solos, pregunta: ¿dinero o uso?",
+          "en": [
+            "Before I get up, do you have any questions for me? Is there anything that I can help you with, you know, so do you guys need to talk about the money? Is it the money aspect?"
+          ],
+          "es": [
+            "Antes de levantarme, ¿tienen alguna pregunta para mí? ¿Hay algo en lo que les pueda ayudar? ¿Necesitan hablar del dinero? ¿Es el aspecto del dinero?"
+          ],
+          "es_audio": "Paso 3. Antes de levantarme, ¿tienen alguna pregunta para mí? ¿Hay algo en lo que les pueda ayudar? ¿Necesitan hablar del dinero? ¿Es el aspecto del dinero?",
+          "audio_en": "c7s3-en.mp3",
+          "audio_es": "c7s3-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí",
+              "target": "c7s1"
+            },
+            {
+              "label": "Dicen que no",
+              "target": "end:c7end1"
+            }
+          ]
+        },
+        {
+          "id": "c7s4",
+          "n": 4,
+          "title": "Paso 4 — No sigas bajando: \"si quieres un Ferrari, pagas el precio\"",
+          "en": [
+            "if you want a Ferrari, but I don't want to pay the price for it."
+          ],
+          "es": [
+            "Si quieres un Ferrari, pero no quieres pagar el precio."
+          ],
+          "es_audio": "Paso 4. Si quieres un Ferrari, pero no quieres pagar el precio.",
+          "audio_en": "c7s4-en.mp3",
+          "audio_es": "c7s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c7end2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c7ask1"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c7end1": {
+          "text_es": "Déjalos hablar solos un minuto."
+        },
+        "c7end2": {
+          "text_es": "Mantén el precio y no bajes más."
+        }
+      },
+      "asks": {
+        "c7ask1": {
+          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?"
+        }
+      },
+      "title_audio": "c7-title-es.mp3"
+    },
+    {
+      "id": "c8",
+      "n": 8,
+      "title": "\"Tengo que hablar con mi asesor financiero\"",
+      "family_en": "I need to talk to my financial advisor.",
+      "family_es": "Tengo que hablar con mi asesor financiero. El asesor dice: no es buena inversión, mejor lo invierto en acciones.",
+      "intro_es": "Caso ocho: tengo que hablar con mi asesor financiero. Esto es lo que tienes que decir.",
+      "intro_audio": "c8-intro-es.mp3",
+      "steps": [
+        {
+          "id": "c8s1",
+          "n": 1,
+          "title": "Paso 1 — El amigo asesor que SÍ compró",
+          "en": [
+            "Your friend bought one on an assumption that it worked a certain way, right? And he bought it at the same day, right? Is he a pretty smart guy?",
+            "I used somebody that he knows, that he trusts, that bought it on the first day."
+          ],
+          "es": [
+            "Tu amigo compró uno asumiendo que funcionaba de cierta manera, ¿verdad? Y lo compró el mismo día, ¿verdad? ¿Es un tipo bastante listo?",
+            "Usé a alguien que él conoce, en quien confía, que lo compró el primer día."
+          ],
+          "es_audio": "Paso 1. Tu amigo compró uno asumiendo que funcionaba de cierta manera, ¿verdad? Y lo compró el mismo día, ¿verdad? ¿Es un tipo bastante listo? Usé a alguien que él conoce, en quien confía, que lo compró el primer día.",
+          "audio_en": "c8s1-en.mp3",
+          "audio_es": "c8s1-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c8s2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c8ask1"
+            }
+          ]
+        },
+        {
+          "id": "c8s2",
+          "n": 2,
+          "title": "Paso 2 — Admite lo malo primero",
+          "en": [
+            "Unfortunately, there are some timeshares out there that tell people... you can use it anywhere and time. And that's 100% not true.",
+            "Take me out of the picture. What does that tell you about what we got going on here?",
+            "We have to earn your trust. I get that."
+          ],
+          "es": [
+            "Desafortunadamente, hay algunos timeshares por ahí que le dicen a la gente... que lo puedes usar en cualquier lugar y en cualquier momento. Y eso es 100% mentira.",
+            "Sácame de la foto. ¿Qué te dice eso de lo que tenemos aquí?",
+            "Tenemos que ganarnos tu confianza. Eso lo entiendo."
+          ],
+          "es_audio": "Paso 2. Desafortunadamente, hay algunos tiempos compartidos por ahí que le dicen a la gente que lo puedes usar en cualquier lugar y en cualquier momento. Y eso es 100% mentira. Sácame de la foto. ¿Qué te dice eso de lo que tenemos aquí? Tenemos que ganarnos tu confianza. Eso lo entiendo.",
+          "audio_en": "c8s2-en.mp3",
+          "audio_es": "c8s2-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c8s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c8ask1"
+            }
+          ]
+        },
+        {
+          "id": "c8s3",
+          "n": 3,
+          "title": "Paso 3 — El cierre: $36,000 contra $120,000",
+          "en": [
+            "On the back of the sheet here, Mr. Riki said that you're gonna spend $120,000. Now, let's say you might not spend that money. This is what y'all agreed on.",
+            "But, let's say you said, well, no, Glenn, that's an estimate. So, let's say, instead of $120,000, I put $36,000 in front of you.",
+            "If I gave you $36,000, because that's what the total this is, and said you could do it your way, and you couldn't spend it on nothing else but vacation, because you said in vacation, you gon' spend $120. We throw that out the window. We just talk 36. If I said you, you couldn't spend it on nothing else but vacation, $36,000. You can either do it your way, spending it on vacation, or do it my way and own. Either way, it's gon' only be spent on vacation. If you was advising somebody on their money, on that $36,000, to do it your way on this way, and they only can spend it on vacation, which way would you buy them all?"
+          ],
+          "es": [
+            "En la parte de atrás de la hoja, el señor Riki dijo que van a gastar $120,000. Ahora, digamos que a lo mejor no gastan ese dinero. Esto es lo que ustedes acordaron.",
+            "Pero, digamos que dices: bueno, no, Glenn, eso es un estimado. Entonces, digamos que, en vez de $120,000, te pongo $36,000 enfrente.",
+            "Si te diera $36,000, porque eso es lo que es el total, y te dijera que lo puedes hacer a tu manera, y que no pudieras gastarlo en nada más que vacaciones, porque dijiste que en vacaciones vas a gastar $120,000. Eso lo tiramos por la ventana. Solo hablamos de 36. Si te dijera que no pudieras gastarlo en nada más que vacaciones, $36,000. Puedes hacerlo a tu manera, gastándolo en vacaciones, o hacerlo a mi manera y ser dueño. De cualquier forma, solo se va a gastar en vacaciones. Si estuvieras asesorando a alguien sobre su dinero, con esos $36,000, para hacerlo a tu manera o de esta manera, y solo lo pueden gastar en vacaciones, ¿de qué forma les dirías que lo hagan?"
+          ],
+          "es_audio": "Paso 3. En la parte de atrás de la hoja, el señor Riki dijo que van a gastar ciento veinte mil dólares. Ahora, digamos que a lo mejor no gastan ese dinero. Esto es lo que ustedes acordaron. Pero, digamos que dices: bueno, no, Glenn, eso es un estimado. Entonces, digamos que, en vez de ciento veinte mil dólares, te pongo treinta y seis mil dólares enfrente. Si te diera treinta y seis mil dólares, porque eso es lo que es el total, y te dijera que lo puedes hacer a tu manera, y que no pudieras gastarlo en nada más que vacaciones, porque dijiste que en vacaciones vas a gastar ciento veinte mil dólares. Eso lo tiramos por la ventana. Solo hablamos de treinta y seis mil. Si te dijera que no pudieras gastarlo en nada más que vacaciones, treinta y seis mil dólares. Puedes hacerlo a tu manera, gastándolo en vacaciones, o hacerlo a mi manera y ser dueño. De cualquier forma, solo se va a gastar en vacaciones. Si estuvieras asesorando a alguien sobre su dinero, con esos treinta y seis mil dólares, para hacerlo a tu manera o de esta manera, y solo lo pueden gastar en vacaciones, ¿de qué forma les dirías que lo hagan?",
+          "audio_en": "c8s3-en.mp3",
+          "audio_es": "c8s3-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c8end1"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c8ask1"
+            }
+          ]
+        },
+        {
+          "id": "c8s4",
+          "n": 4,
+          "title": "Paso 4 — Si dice \"I guess / probably\", aprieta",
+          "en": [
+            "What do you mean you guess? Why do you say, I don't answer? Why do you say, what do you mean?"
+          ],
+          "es": [
+            "¿Qué quieres decir con que supones? ¿Por qué dices eso? ¿Qué quieres decir?"
+          ],
+          "es_audio": "Paso 4. ¿Qué quieres decir con que supones? ¿Por qué dices eso? ¿Qué quieres decir?",
+          "audio_en": "c8s4-en.mp3",
+          "audio_es": "c8s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c8s3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c8ask1"
+            }
+          ]
+        }
+      ],
+      "ends": {
+        "c8end1": {
+          "text_es": "Ciérralo a tu manera: son dueños."
+        }
+      },
+      "asks": {
+        "c8ask1": {
+          "text_es": "Pregúntales por qué: ¿qué es lo que los detiene?"
+        }
+      },
+      "title_audio": "c8-title-es.mp3"
+    }
+  ],
+  "drops": {
+    "title": "La escalera de drops (para después del sí)",
+    "note": "Estos son los drops que se hacen el 99% de las veces, de mayor a menor. Cada drop se trabaja con su justificación — no se suelta rápido.",
+    "rungs": [
+      {
+        "price": "$76,900",
+        "desc": "TT — 4 cuartos, Peak, todo el año"
+      },
+      {
+        "price": "$46,900",
+        "desc": "HIHI — 4 cuartos, Peak, todo el año"
+      },
+      {
+        "price": "$22,500",
+        "desc": "HI — 2 cuartos, Peak, todo el año"
+      },
+      {
+        "price": "$13,700",
+        "desc": "HI — 2 cuartos, Peak, cada dos años"
+      },
+      {
+        "price": "$10,800 o $9,900",
+        "desc": "T — a criterio del T.O. (en el inventario figura como HI, pero se presenta como T porque es el tope de la montaña, el penthouse)"
+      },
+      {
+        "price": "$7,100",
+        "desc": "Q — 1 cuarto, Value, cada dos años"
+      },
+      {
+        "price": "$6,000",
+        "desc": "Myrtle Beach — 2 cuartos, Value, cada dos años"
+      }
+    ],
+    "justification": "Cuando los dueños hacen upgrade a una cabaña más grande, todo lo que han invertido pasa a la cabaña nueva, y el saldo pendiente que queda en la cabaña pequeña es el saldo del inventario especial — se llama \"trade-in balance\". Ese saldo es el precio del drop. Condición: para usar ese inventario deben esperar hasta el 1 de enero de 2027.",
+    "first_drop_numbers": "Primer drop ($76,900): enganche $7,700, cierre $1,538, Interval $109, total hoy $9,347, saldo $69,200, mensual $1,390.",
+    "pacing": "No te entretengas en los precios grandes si ves que no tienen dinero; no bajes tan rápido que pierdas una buena venta, ni tan lento que se les acabe la paciencia antes de ver los otros precios."
+  }
+}
