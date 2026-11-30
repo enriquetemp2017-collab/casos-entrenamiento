@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casos paso a paso — Qué decir en la mesa</title>
+<meta name="description" content="Casos de entrenamiento Westgate con su solución en audio: qué decir, y si te contestan esto, qué decir después. En español y en inglés.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#14263f">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #eef1f5; color: #1c2733; line-height: 1.5; }
+  header { background: #14263f; color: #fff; padding: 28px 20px 22px; }
+  header .wrap, main .wrap, footer .wrap { max-width: 720px; margin: 0 auto; }
+  header h1 { font-size: 26px; letter-spacing: .5px; }
+  header .sub { color: #c9d4e4; font-size: 14px; margin-top: 4px; }
+  header .stats { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+  header .stat { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: 20px; padding: 5px 12px; font-size: 13px; color: #e8eef7; }
+  header .hint { margin-top: 12px; font-size: 13.5px; color: #ffd97a; font-weight: 600; }
+  main { padding: 16px 12px 40px; }
+  .card { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(20,38,63,.10); padding: 18px 18px 16px; margin-bottom: 16px; }
+  .case-num { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #b8860b; }
+  .card h2 { font-size: 20px; margin: 4px 0 8px; color: #14263f; }
+  .family { font-size: 14.5px; color: #44566b; margin-bottom: 6px; }
+  .family b { color: #14263f; }
+  .family-en { font-size: 14px; color: #7a8a9c; font-style: italic; margin-bottom: 12px; }
+  .btn { display: block; width: 100%; padding: 15px 16px; font-size: 16px; font-weight: 700; text-align: center; color: #fff; background: #1d5fae; border: none; border-radius: 12px; cursor: pointer; margin-top: 10px; }
+  .btn:active { background: #17497f; }
+  .btn.secondary { background: #fff; color: #1d5fae; border: 1.5px solid #b9d2ea; }
+  .btn.gold { background: #b8860b; }
+  .btn.branch-yes { background: #1e7a34; }
+  .btn.branch-no { background: #8a5a00; }
+  .btn.small { font-size: 14px; padding: 10px 14px; }
+  .back-link { display: inline-block; font-size: 14px; font-weight: 700; color: #1d5fae; background: none; border: none; cursor: pointer; padding: 6px 0; margin-bottom: 8px; }
+  .step-title { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #b8860b; margin-bottom: 4px; }
+  .node-title { font-size: 21px; color: #14263f; margin-bottom: 14px; }
+  .quote-en { background: #eaf2fb; border-left: 4px solid #1d5fae; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 17px; font-weight: 600; color: #14263f; }
+  .quote-es { background: #f7f9fc; border: 1px solid #e6ebf1; border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; font-size: 15px; color: #44566b; }
+  .audio-label { font-size: 13px; font-weight: 700; color: #14263f; margin: 12px 0 6px; }
+  audio { width: 100%; outline: none; margin-bottom: 4px; }
+  .branch-head { font-size: 15px; font-weight: 700; color: #14263f; margin: 18px 0 4px; }
+  .branch-sub { font-size: 13.5px; color: #7a8a9c; margin-bottom: 6px; }
+  .end-box { background: #e6f4ea; border: 1px solid #9fd6ab; border-radius: 10px; padding: 16px; font-size: 17px; font-weight: 700; color: #1e7a34; margin-bottom: 14px; }
+  .ask-box { background: #fdf6e0; border: 1px solid #ecd27a; border-radius: 10px; padding: 16px; font-size: 16px; font-weight: 700; color: #7a5a00; margin-bottom: 14px; }
+  .step-list { list-style: none; }
+  .step-list li { margin-bottom: 8px; }
+  .step-list button { display: block; width: 100%; text-align: left; padding: 12px 14px; font-size: 15px; font-weight: 600; color: #14263f; background: #f7f9fc; border: 1px solid #e6ebf1; border-radius: 10px; cursor: pointer; }
+  .step-list button:active { background: #eaf2fb; }
+  .done-badge { float: right; color: #1e7a34; font-weight: 700; }
+  .drop-row { display: flex; gap: 10px; padding: 9px 0; border-bottom: 1px solid #eef1f5; font-size: 15px; }
+  .drop-row:last-child { border-bottom: none; }
+  .drop-price { font-weight: 800; color: #14263f; min-width: 108px; }
+  .drop-desc { color: #44566b; }
+  .note { font-size: 13.5px; color: #44566b; background: #f7f9fc; border-radius: 8px; padding: 10px 12px; margin-top: 12px; }
+  .section-head { font-size: 15px; font-weight: 800; color: #14263f; margin: 22px 0 10px; }
+  footer { text-align: center; color: #7a8a9c; font-size: 12.5px; padding: 0 12px 30px; }
+  .loading { text-align: center; color: #7a8a9c; padding: 40px 0; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Casos paso a paso</h1>
+    <div class="sub">Qué decir en la mesa, en audio &middot; Sales Manager Training &middot; Westgate Smoky Mountain</div>
+    <div class="stats">
+      <span class="stat">8 casos</span>
+      <span class="stat">41 pasos</span>
+      <span class="stat">Español + inglés</span>
+    </div>
+    <div class="hint" id="progress">Practicados: 0 de 8</div>
+  </div>
+</header>
+<main>
+  <div class="wrap" id="app"><div class="loading">Cargando los casos&hellip;</div></div>
+</main>
+<footer>
+  <div class="wrap">Casos paso a paso &middot; Frases exactas de Glenn &middot; Solo para Enrique &middot; Noviembre 2026</div>
+</footer>
+<script>
+(function () {
+  var app = document.getElementById("app");
+  var progressEl = document.getElementById("progress");
+  var DATA = null;
+  var PREFIX = "casos:practiced:";
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function practiced(id) {
+    try { return localStorage.getItem(PREFIX + id) === "1"; } catch (e) { return false; }
+  }
+  function setPracticed(id, on) {
+    try {
+      if (on) { localStorage.setItem(PREFIX + id, "1"); }
+      else { localStorage.removeItem(PREFIX + id); }
+    } catch (e) {}
+    updateProgress();
+  }
+  function updateProgress() {
+    if (!DATA) return;
+    var n = DATA.cases.filter(function (c) { return practiced(c.id); }).length;
+    progressEl.textContent = "Practicados: " + n + " de " + DATA.cases.length;
+  }
+
+  function audioBlock(label, file) {
+    return '<div class="audio-label">' + label + '</div>' +
+      '<audio controls preload="none" src="audio/' + esc(file) + '"></audio>';
+  }
+
+  var sharedAudio = null;
+  function playFile(file) {
+    try {
+      if (!sharedAudio) sharedAudio = new Audio();
+      sharedAudio.pause();
+      sharedAudio.src = "audio/" + file;
+      var p = sharedAudio.play();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+
+  function caseById(id) {
+    for (var i = 0; i < DATA.cases.length; i++) {
+      if (DATA.cases[i].id === id) return DATA.cases[i];
+    }
+    return null;
+  }
+  function stepById(c, id) {
+    for (var i = 0; i < c.steps.length; i++) {
+      if (c.steps[i].id === id) return c.steps[i];
+    }
+    return null;
+  }
+
+  function renderHome() {
+    var h = "";
+    h += '<section class="card">' +
+      '<div class="case-num">Para empezar</div>' +
+      '<h2>El trial close — la frase que abre todo</h2>' +
+      '<p class="family">Esta es la frase que dices antes de mostrar cualquier precio.</p>' +
+      '<div class="quote-en">&ldquo;' + esc(DATA.trial_close.en[0]) + '&rdquo;</div>' +
+      '<div class="quote-es">&ldquo;' + esc(DATA.trial_close.es[0]) + '&rdquo;</div>' +
+      audioBlock("▶ Escucha en español", DATA.trial_close.audio_es) +
+      audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", DATA.trial_close.audio_en) +
+      '</section>';
+    h += '<div class="section-head">Los 8 casos — toca uno y practica</div>';
+    DATA.cases.forEach(function (c) {
+      var done = practiced(c.id) ? '<span class="done-badge">✓ Practicado</span>' : "";
+      h += '<section class="card">' +
+        '<div class="case-num">Caso ' + c.n + ' de 8' + done + '</div>' +
+        '<h2>' + esc(c.title) + '</h2>' +
+        '<p class="family"><b>La familia dice:</b> ' + esc(c.family_es) + '</p>' +
+        '<p class="family-en">&ldquo;' + esc(c.family_en) + '&rdquo;</p>' +
+        '<button class="btn" data-go="case:' + c.id + '">Practicar este caso</button>' +
+        '<button class="btn secondary small" data-title-audio="' + esc(c.title_audio) + '">▶ Escuchar el título</button>' +
+        '<button class="btn secondary small" data-go="steps:' + c.id + '">Ver los pasos</button>' +
+        '</section>';
+    });
+    h += '<div class="section-head">La escalera de drops (para después del sí)</div>' +
+      '<section class="card">' +
+      '<p class="family">' + esc(DATA.drops.note) + '</p>';
+    DATA.drops.rungs.forEach(function (r) {
+      h += '<div class="drop-row"><span class="drop-price">' + esc(r.price) + '</span><span class="drop-desc">' + esc(r.desc) + '</span></div>';
+    });
+    h += '<div class="note">' + esc(DATA.drops.justification) + '</div>' +
+      '<div class="note">' + esc(DATA.drops.first_drop_numbers) + '</div>' +
+      '<div class="note">' + esc(DATA.drops.pacing) + '</div>' +
+      '</section>';
+    app.innerHTML = h;
+    updateProgress();
+    window.scrollTo(0, 0);
+  }
+
+  function renderCase(c, showSteps, autoplayTitle) {
+    var h = "";
+    h += '<button class="back-link" data-go="home">← Todos los casos</button>';
+    h += '<section class="card">' +
+      '<div class="case-num">Caso ' + c.n + ' de 8</div>' +
+      '<h2>' + esc(c.title) + '</h2>' +
+      '<p class="family"><b>La familia dice:</b> ' + esc(c.family_es) + '</p>' +
+      '<p class="family-en">&ldquo;' + esc(c.family_en) + '&rdquo;</p>' +
+      audioBlock("▶ Escucha el título del caso", c.title_audio) +
+      audioBlock("▶ Escucha el caso en español", c.intro_audio) +
+      '<button class="btn" data-go="node:' + c.id + ':' + c.steps[0].id + '">Empezar por el Paso 1</button>' +
+      '<button class="btn secondary small" data-go="steps:' + c.id + '">Ver todos los pasos</button>' +
+      '</section>';
+    if (showSteps) {
+      h += '<div class="section-head">Pasos del caso ' + c.n + '</div><section class="card"><ul class="step-list">';
+      c.steps.forEach(function (s) {
+        h += '<li><button data-go="node:' + c.id + ':' + s.id + '">' + esc(s.title) + '</button></li>';
+      });
+      h += '</ul></section>';
+    }
+    h += '<button class="btn ' + (practiced(c.id) ? 'gold' : 'secondary') + '" data-practice="' + c.id + '">' +
+      (practiced(c.id) ? '✓ Ya lo practiqué' : 'Marcar como practicado') + '</button>';
+    app.innerHTML = h;
+    updateProgress();
+    window.scrollTo(0, 0);
+    if (autoplayTitle && c.title_audio) playFile(c.title_audio);
+  }
+
+  function renderNode(caseId, nodeId) {
+    var c = caseById(caseId);
+    if (!c) { renderHome(); return; }
+    var h = "";
+    h += '<button class="back-link" data-go="case:' + c.id + '">← Caso ' + c.n + '</button>';
+    h += '<button class="back-link" data-go="home" style="float:right">Todos los casos</button>';
+
+    if (nodeId.indexOf("end:") === 0) {
+      var end = c.ends[nodeId.slice(4)];
+      h += '<section class="card">' +
+        '<div class="step-title">Fin del camino</div>' +
+        '<h2 class="node-title">Así se cierra este caso</h2>' +
+        '<div class="end-box">' + esc(end.text_es) + '</div>' +
+        '<button class="btn" data-go="steps:' + c.id + '">Repasar los pasos del caso</button>' +
+        '<button class="btn secondary" data-go="home">Volver a los casos</button>' +
+        '</section>';
+      app.innerHTML = h;
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    if (nodeId.indexOf("ask:") === 0) {
+      var ask = c.asks[nodeId.slice(4)];
+      h += '<section class="card">' +
+        '<div class="step-title">Pregúntales por qué</div>' +
+        '<h2 class="node-title">Escucha lo que te contestan</h2>' +
+        '<div class="ask-box">' + esc(ask.text_es) + '</div>';
+      if (ask.en) {
+        ask.en.forEach(function (q) { h += '<div class="quote-en">&ldquo;' + esc(q) + '&rdquo;</div>'; });
+        ask.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
+        h += audioBlock("▶ Escucha en español", ask.audio_es);
+        h += audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", ask.audio_en);
+      }
+      h += '<div class="note">Escucha lo que te contestan y elige el paso que sigue.</div>' +
+        '<button class="btn" data-go="steps:' + c.id + '">Ver los pasos del caso</button>' +
+        '<button class="btn secondary" data-go="home">Volver a los casos</button>' +
+        '</section>';
+      app.innerHTML = h;
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    var s = stepById(c, nodeId);
+    if (!s) { renderCase(c, true); return; }
+    h += '<section class="card">' +
+      '<div class="step-title">Caso ' + c.n + ' · ' + esc(c.title) + '</div>' +
+      '<h2 class="node-title">' + esc(s.title) + '</h2>';
+    h += '<div class="audio-label">Lo que tienes que decir — en inglés</div>';
+    s.en.forEach(function (q) { h += '<div class="quote-en">&ldquo;' + esc(q) + '&rdquo;</div>'; });
+    h += '<div class="audio-label">En español — lo que significa</div>';
+    s.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
+    h += audioBlock("▶ Escucha en español", s.audio_es);
+    h += audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", s.audio_en);
+    if (s.branches && s.branches.length) {
+      h += '<div class="branch-head">¿Qué te contesta la familia?</div>' +
+        '<div class="branch-sub">Toca lo que te digan y sigue el camino.</div>';
+      s.branches.forEach(function (b, i) {
+        var cls = i === 0 ? "btn branch-yes" : "btn branch-no";
+        h += '<button class="' + cls + '" data-go="node:' + c.id + ':' + b.target + '">' + esc(b.label) + '</button>';
+      });
+    }
+    h += '<button class="btn secondary small" data-go="steps:' + c.id + '">Ver todos los pasos del caso</button>' +
+      '</section>';
+    app.innerHTML = h;
+    window.scrollTo(0, 0);
+  }
+
+  function renderSteps(caseId) {
+    var c = caseById(caseId);
+    if (!c) { renderHome(); return; }
+    renderCase(c, true);
+  }
+
+  app.addEventListener("click", function (e) {
+    var t = e.target;
+    while (t && t !== app && !t.getAttribute("data-go") && !t.getAttribute("data-practice") && !t.getAttribute("data-title-audio")) {
+      t = t.parentElement;
+    }
+    if (!t || t === app) return;
+    var ta = t.getAttribute("data-title-audio");
+    if (ta) { playFile(ta); return; }
+    var go = t.getAttribute("data-go");
+    var pr = t.getAttribute("data-practice");
+    if (pr) {
+      setPracticed(pr, !practiced(pr));
+      renderCase(caseById(pr), false);
+      return;
+    }
+    if (!go) return;
+    var parts = go.split(":");
+    if (parts[0] === "home") renderHome();
+    else if (parts[0] === "case") renderCase(caseById(parts[1]), false, true);
+    else if (parts[0] === "steps") renderSteps(parts[1]);
+    else if (parts[0] === "node") renderNode(parts[1], parts.slice(2).join(":"));
+  });
+
+  fetch("cases.json").then(function (r) {
+    if (!r.ok) throw new Error("cases.json " + r.status);
+    return r.json();
+  }).then(function (d) {
+    DATA = d;
+    renderHome();
+  }).catch(function (err) {
+    app.innerHTML = '<div class="loading">No se pudieron cargar los casos. Revisa tu conexión y vuelve a abrir la aplicación.</div>';
+  });
+})();
+</script>
+</body>
+</html>
