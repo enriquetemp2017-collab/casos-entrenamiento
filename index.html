@@ -196,7 +196,7 @@
     <p class="hero-sub">Qu&eacute; decir en la mesa, en audio &mdash; la frase exacta, y si te contestan esto, qu&eacute; decir despu&eacute;s.</p>
     <div class="stats">
       <div class="stat"><span class="stat-num">8</span><span class="stat-label">casos</span></div>
-      <div class="stat"><span class="stat-num">41</span><span class="stat-label">pasos</span></div>
+      <div class="stat"><span class="stat-num">51</span><span class="stat-label">pasos</span></div>
       <div class="stat"><span class="stat-num">ES + EN</span><span class="stat-label">audios</span></div>
     </div>
     <div class="progress-wrap">
@@ -382,6 +382,14 @@
         ask.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
         h += audioBlock("&#9654; Escucha en ingl&eacute;s &mdash; como lo tienes que decir t&uacute;", ask.audio_en);
         h += audioBlock("&#9654; Escucha en espa&ntilde;ol", ask.audio_es);
+      }
+      if (ask.branches && ask.branches.length) {
+        h += '<div class="branch-head">&iquest;Qu&eacute; te contestan?</div>' +
+          '<div class="branch-sub">Toca lo que te digan y sigue el camino.</div>';
+        ask.branches.forEach(function (b, i) {
+          var cls = i === 0 ? "btn branch-yes" : "btn branch-no";
+          h += '<button class="' + cls + '" data-go="node:' + c.id + ':' + b.target + '">' + esc(b.label) + '</button>';
+        });
       }
       h += '<div class="note">Escucha lo que te contestan y elige el paso que sigue.</div>' +
         '<button class="btn" data-go="steps:' + c.id + '">Ver los pasos del caso</button>' +
