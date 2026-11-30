@@ -7,70 +7,203 @@
 <meta name="description" content="Casos de entrenamiento Westgate con su solución en audio: qué decir, y si te contestan esto, qué decir después. En español y en inglés.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#c96f2e">
+<meta name="theme-color" content="#0e0f11">
 <style>
+  :root { color-scheme: dark; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #fdf6ec; color: #3a2a1a; line-height: 1.55; }
-  header { background: linear-gradient(135deg, #b85c1e, #e08a3c); color: #fff; padding: 28px 20px 24px; border-radius: 0 0 26px 26px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0e0f11; color: #f2efe9; line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- HERO ---------- */
+  header {
+    background:
+      radial-gradient(560px 260px at 12% -8%, rgba(240,180,41,.22), transparent 62%),
+      radial-gradient(480px 260px at 92% 108%, rgba(45,212,191,.16), transparent 60%),
+      linear-gradient(180deg, #17191d 0%, #0e0f11 100%);
+    padding: 34px 20px 30px;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+  }
   header .wrap, main .wrap, footer .wrap { max-width: 720px; margin: 0 auto; }
-  header h1 { font-size: 27px; letter-spacing: .5px; }
-  header .sub { color: #ffeeda; font-size: 14px; margin-top: 4px; }
-  header .stats { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
-  header .stat { background: rgba(255,255,255,.20); border: 1px solid rgba(255,255,255,.32); border-radius: 20px; padding: 5px 12px; font-size: 13px; color: #fff8ef; }
-  header .hint { margin-top: 12px; font-size: 13.5px; color: #ffe9a8; font-weight: 600; }
-  header .warm { margin-top: 10px; font-size: 15px; color: #fff3e0; }
-  main { padding: 16px 12px 40px; }
-  .card { background: #fffdf8; border: 1px solid #f3e2c8; border-radius: 18px; box-shadow: 0 2px 10px rgba(180,110,40,.10); padding: 20px 18px 16px; margin-bottom: 16px; }
-  .case-num { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #c96f2e; }
-  .card h2 { font-size: 20px; margin: 4px 0 8px; color: #7a3c10; }
-  .family { font-size: 14.5px; color: #6b5138; margin-bottom: 6px; }
-  .family b { color: #7a3c10; }
-  .family-en { font-size: 14px; color: #9a7b5c; font-style: italic; margin-bottom: 12px; }
-  .btn { display: block; width: 100%; padding: 16px 16px; font-size: 16px; font-weight: 700; text-align: center; color: #fff; background: #e07b39; border: none; border-radius: 16px; cursor: pointer; margin-top: 10px; }
-  .btn:active { background: #c25e1f; }
-  .btn.secondary { background: #fffdf8; color: #c25e1f; border: 1.5px solid #f0c9a0; }
-  .btn.gold { background: #e8a04c; }
-  .btn.branch-yes { background: #5b8c5a; }
-  .btn.branch-no { background: #a06a35; }
-  .btn.small { font-size: 14px; padding: 11px 14px; }
-  .back-link { display: inline-block; font-size: 14px; font-weight: 700; color: #c25e1f; background: none; border: none; cursor: pointer; padding: 6px 0; margin-bottom: 8px; }
-  .step-title { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #c96f2e; margin-bottom: 4px; }
-  .node-title { font-size: 21px; color: #7a3c10; margin-bottom: 14px; }
-  .quote-en { background: #fdeeda; border-left: 4px solid #e07b39; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; font-size: 17px; font-weight: 600; color: #5c3410; }
-  .quote-es { background: #fdf6ec; border: 1px solid #f3e2c8; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-size: 15px; color: #6b5138; }
-  .audio-label { font-size: 13px; font-weight: 700; color: #7a3c10; margin: 12px 0 6px; }
-  audio { width: 100%; outline: none; margin-bottom: 4px; }
-  .branch-head { font-size: 15px; font-weight: 700; color: #7a3c10; margin: 18px 0 4px; }
-  .branch-sub { font-size: 13.5px; color: #9a7b5c; margin-bottom: 6px; }
-  .end-box { background: #e9f5e4; border: 1px solid #a8d5a0; border-radius: 12px; padding: 16px; font-size: 17px; font-weight: 700; color: #3f6b3a; margin-bottom: 14px; }
-  .ask-box { background: #fdf3d7; border: 1px solid #f0d48a; border-radius: 12px; padding: 16px; font-size: 16px; font-weight: 700; color: #7a5a00; margin-bottom: 14px; }
+  .eyebrow {
+    font-size: 11.5px; font-weight: 800; letter-spacing: 2.2px; text-transform: uppercase;
+    color: #2dd4bf; margin-bottom: 10px;
+  }
+  header h1 { font-size: 36px; line-height: 1.08; font-weight: 800; letter-spacing: -.5px; }
+  header h1 .gold { color: #f0b429; }
+  .hero-sub { color: #b9b4a8; font-size: 15.5px; margin-top: 10px; max-width: 560px; }
+  .stats { display: flex; gap: 12px; margin-top: 22px; }
+  .stat {
+    flex: 1; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.09);
+    border-radius: 16px; padding: 12px 10px 10px; text-align: center;
+  }
+  .stat-num { display: block; font-size: 26px; font-weight: 800; color: #f0b429; line-height: 1.1; }
+  .stat-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #8f8a7e; margin-top: 2px; }
+  .progress-wrap { margin-top: 20px; }
+  .progress-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #d8d3c7; margin-bottom: 7px; }
+  .progress-pct { color: #f0b429; }
+  .progress-track { height: 10px; border-radius: 99px; background: rgba(255,255,255,.09); overflow: hidden; }
+  .progress-fill {
+    height: 100%; width: 0%; border-radius: 99px;
+    background: linear-gradient(90deg, #d99a16, #f0b429 55%, #2dd4bf);
+    transition: width .45s ease;
+  }
+  .hero-line { margin-top: 18px; font-size: 15px; color: #e8e2d4; }
+  .hero-line b { color: #f0b429; }
+
+  /* ---------- LAYOUT ---------- */
+  main { padding: 20px 14px 44px; }
+  .section-head {
+    font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;
+    color: #f0b429; margin: 28px 4px 12px; display: flex; align-items: center; gap: 10px;
+  }
+  .section-head::after { content: ""; flex: 1; height: 1px; background: rgba(255,255,255,.10); }
+
+  /* ---------- CARDS ---------- */
+  .card {
+    background: linear-gradient(180deg, #1d2025, #181b1f);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.45);
+    padding: 22px 20px 18px; margin-bottom: 16px;
+  }
+  .card.featured {
+    border: 1.5px solid rgba(240,180,41,.55);
+    background:
+      radial-gradient(420px 180px at 85% -20%, rgba(240,180,41,.16), transparent 65%),
+      linear-gradient(180deg, #221d12, #181b1f);
+  }
+  .case-num { font-size: 11.5px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: #2dd4bf; }
+  .card.featured .case-num { color: #f0b429; }
+  .card h2 { font-size: 22px; line-height: 1.2; margin: 6px 0 10px; font-weight: 800; letter-spacing: -.3px; }
+  .family { font-size: 15px; color: #c9c3b6; margin-bottom: 6px; }
+  .family b { color: #f2efe9; }
+  .family-en { font-size: 14px; color: #8f8a7e; font-style: italic; margin-bottom: 14px; }
+
+  /* ---------- CASE TILES ---------- */
+  .tile {
+    display: flex; gap: 16px;
+    background: linear-gradient(180deg, #1d2025, #17191d);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.45);
+    padding: 18px 18px 16px; margin-bottom: 14px;
+  }
+  .tile.done { border-color: rgba(45,212,191,.55); }
+  .tile-num {
+    flex: 0 0 62px; height: 62px; border-radius: 18px;
+    background: linear-gradient(145deg, #f5c04a, #d99a16);
+    color: #1a1206; font-size: 30px; font-weight: 800; line-height: 62px; text-align: center;
+    box-shadow: 0 6px 18px rgba(217,154,22,.35);
+  }
+  .tile.done .tile-num { background: linear-gradient(145deg, #2dd4bf, #0f766e); color: #04211d; box-shadow: 0 6px 18px rgba(45,212,191,.28); }
+  .tile-body { flex: 1; min-width: 0; }
+  .tile-body .case-num { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .tile-body h2 { font-size: 19px; line-height: 1.25; margin: 4px 0 8px; font-weight: 800; }
+  .tile-actions { display: flex; gap: 10px; margin-top: 12px; }
+  .tile-actions .btn { flex: 1 1 0; width: auto; margin-top: 0; min-width: 0; }
+  .done-badge {
+    font-size: 11px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase;
+    color: #2dd4bf; background: rgba(45,212,191,.12); border: 1px solid rgba(45,212,191,.35);
+    border-radius: 99px; padding: 3px 9px; white-space: nowrap;
+  }
+  .steps-link {
+    display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 700;
+    color: #2dd4bf; background: none; border: none; cursor: pointer; padding: 4px 0;
+  }
+
+  /* ---------- BUTTONS ---------- */
+  .btn {
+    display: block; width: 100%; padding: 16px; font-size: 16px; font-weight: 800; text-align: center;
+    color: #1a1206; background: linear-gradient(135deg, #f5c04a, #e09a17);
+    border: none; border-radius: 16px; cursor: pointer; margin-top: 10px;
+    box-shadow: 0 6px 18px rgba(217,154,22,.30);
+  }
+  .btn:active { filter: brightness(.92); }
+  .btn.secondary {
+    background: rgba(255,255,255,.05); color: #f2efe9;
+    border: 1px solid rgba(255,255,255,.16); box-shadow: none;
+  }
+  .btn.gold { background: linear-gradient(135deg, #0f766e, #14b8a6); color: #e6fffa; box-shadow: 0 6px 18px rgba(20,184,166,.28); }
+  .btn.branch-yes { background: linear-gradient(135deg, #0f766e, #14b8a6); color: #e6fffa; box-shadow: 0 6px 18px rgba(20,184,166,.28); }
+  .btn.branch-no { background: rgba(240,180,41,.10); color: #f5c04a; border: 1.5px solid rgba(240,180,41,.45); box-shadow: none; }
+  .btn.small { font-size: 14px; padding: 12px 14px; }
+  .back-link {
+    display: inline-block; font-size: 14px; font-weight: 800; color: #2dd4bf;
+    background: none; border: none; cursor: pointer; padding: 6px 0; margin-bottom: 10px;
+  }
+
+  /* ---------- STEP / QUOTES / AUDIO ---------- */
+  .step-title { font-size: 12px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: #2dd4bf; margin-bottom: 6px; }
+  .node-title { font-size: 22px; line-height: 1.2; margin-bottom: 16px; font-weight: 800; letter-spacing: -.3px; }
+  .quote-en {
+    background: rgba(45,212,191,.09); border-left: 4px solid #2dd4bf; border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 12px; font-size: 17px; font-weight: 600; color: #eafaf6;
+  }
+  .quote-es {
+    background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 14px; font-size: 15px; color: #c9c3b6;
+  }
+  .audio-label { font-size: 13px; font-weight: 800; color: #f0b429; margin: 14px 0 7px; }
+  .audio-label:first-of-type { margin-top: 4px; }
+  audio { width: 100%; outline: none; margin-bottom: 4px; border-radius: 12px; }
+  .branch-head { font-size: 16px; font-weight: 800; color: #f2efe9; margin: 20px 0 4px; }
+  .branch-sub { font-size: 13.5px; color: #8f8a7e; margin-bottom: 8px; }
+  .end-box {
+    background: rgba(45,212,191,.10); border: 1px solid rgba(45,212,191,.40); border-radius: 14px;
+    padding: 18px; font-size: 17px; font-weight: 700; color: #c9f5ec; margin-bottom: 14px;
+  }
+  .ask-box {
+    background: rgba(240,180,41,.09); border: 1px solid rgba(240,180,41,.40); border-radius: 14px;
+    padding: 18px; font-size: 16px; font-weight: 700; color: #fbe3a7; margin-bottom: 14px;
+  }
   .step-list { list-style: none; }
   .step-list li { margin-bottom: 8px; }
-  .step-list button { display: block; width: 100%; text-align: left; padding: 12px 14px; font-size: 15px; font-weight: 600; color: #7a3c10; background: #fdf6ec; border: 1px solid #f3e2c8; border-radius: 12px; cursor: pointer; }
-  .step-list button:active { background: #fdeeda; }
-  .done-badge { float: right; color: #3f6b3a; font-weight: 700; }
-  .drop-row { display: flex; gap: 10px; padding: 9px 0; border-bottom: 1px solid #f3e2c8; font-size: 15px; }
-  .drop-row:last-child { border-bottom: none; }
-  .drop-price { font-weight: 800; color: #7a3c10; min-width: 108px; }
-  .drop-desc { color: #6b5138; }
-  .note { font-size: 13.5px; color: #6b5138; background: #fdf6ec; border-radius: 10px; padding: 10px 12px; margin-top: 12px; }
-  .section-head { font-size: 16px; font-weight: 800; color: #7a3c10; margin: 22px 0 10px; }
-  footer { text-align: center; color: #9a7b5c; font-size: 12.5px; padding: 0 12px 30px; }
-  .loading { text-align: center; color: #9a7b5c; padding: 40px 0; font-size: 15px; }
+  .step-list button {
+    display: block; width: 100%; text-align: left; padding: 14px 16px; font-size: 15px; font-weight: 600;
+    color: #f2efe9; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
+    border-radius: 14px; cursor: pointer;
+  }
+  .step-list button:active { background: rgba(240,180,41,.12); }
+
+  /* ---------- DROPS STAIRCASE ---------- */
+  .stair { margin-bottom: 10px; }
+  .stair-inner {
+    background: linear-gradient(180deg, #22262c, #1a1d21);
+    border: 1px solid rgba(255,255,255,.09); border-left: 4px solid #f0b429;
+    border-radius: 14px; padding: 13px 16px 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.35);
+  }
+  .stair-price { font-size: 21px; font-weight: 800; color: #f0b429; letter-spacing: -.3px; }
+  .stair-desc { font-size: 13.5px; color: #b9b4a8; margin-top: 2px; }
+  .note {
+    font-size: 13.5px; color: #b9b4a8; background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.07); border-radius: 12px; padding: 12px 14px; margin-top: 12px;
+  }
+  .note b { color: #f2efe9; }
+
+  footer { text-align: center; color: #6f6a5f; font-size: 12.5px; padding: 0 12px 32px; }
+  .loading { text-align: center; color: #8f8a7e; padding: 40px 0; font-size: 15px; }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <h1>Casos paso a paso</h1>
-    <div class="sub">Qué decir en la mesa, en audio &middot; Sales Manager Training &middot; Westgate Smoky Mountain</div>
+    <div class="eyebrow">Sales Manager Training &middot; Westgate Smoky Mountain</div>
+    <h1>Casos <span class="gold">paso a paso</span></h1>
+    <p class="hero-sub">Qu&eacute; decir en la mesa, en audio &mdash; la frase exacta, y si te contestan esto, qu&eacute; decir despu&eacute;s.</p>
     <div class="stats">
-      <span class="stat">8 casos</span>
-      <span class="stat">41 pasos</span>
-      <span class="stat">Español + inglés</span>
+      <div class="stat"><span class="stat-num">8</span><span class="stat-label">casos</span></div>
+      <div class="stat"><span class="stat-num">41</span><span class="stat-label">pasos</span></div>
+      <div class="stat"><span class="stat-num">ES + EN</span><span class="stat-label">audios</span></div>
     </div>
-    <div class="hint" id="progress">Practicados: 0 de 8</div>
-    <div class="warm">Escucha, repite y practica &mdash; cada caso te deja m&aacute;s cerca de cerrar. &iexcl;T&uacute; puedes!</div>
+    <div class="progress-wrap">
+      <div class="progress-head"><span id="progress">Practicados: 0 de 8</span><span class="progress-pct" id="progressPct">0%</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+    <p class="hero-line">Escucha, repite y practica &mdash; cada caso te deja m&aacute;s cerca de cerrar. <b>&iexcl;T&uacute; puedes!</b></p>
   </div>
 </header>
 <main>
@@ -83,6 +216,8 @@
 (function () {
   var app = document.getElementById("app");
   var progressEl = document.getElementById("progress");
+  var progressFill = document.getElementById("progressFill");
+  var progressPct = document.getElementById("progressPct");
   var DATA = null;
   var PREFIX = "casos:practiced:";
 
@@ -103,7 +238,11 @@
   function updateProgress() {
     if (!DATA) return;
     var n = DATA.cases.filter(function (c) { return practiced(c.id); }).length;
-    progressEl.textContent = "Practicados: " + n + " de " + DATA.cases.length;
+    var total = DATA.cases.length;
+    progressEl.textContent = "Practicados: " + n + " de " + total;
+    var pct = total ? Math.round(n / total * 100) : 0;
+    if (progressPct) progressPct.textContent = pct + "%";
+    if (progressFill) progressFill.style.width = pct + "%";
   }
 
   function audioBlock(label, file) {
@@ -137,33 +276,42 @@
 
   function renderHome() {
     var h = "";
-    h += '<section class="card">' +
-      '<div class="case-num">Para empezar &mdash; con calma y con confianza</div>' +
+    h += '<section class="card featured">' +
+      '<div class="case-num">Empieza aqu&iacute; &mdash; antes de cualquier precio</div>' +
       '<h2>El trial close &mdash; la frase que abre todo</h2>' +
       '<p class="family">Dila con calma y con confianza &mdash; t&uacute; ya la sabes. Va antes de mostrar cualquier precio.</p>' +
       '<div class="quote-en">&ldquo;' + esc(DATA.trial_close.en[0]) + '&rdquo;</div>' +
       '<div class="quote-es">&ldquo;' + esc(DATA.trial_close.es[0]) + '&rdquo;</div>' +
-      audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", DATA.trial_close.audio_en) +
-      audioBlock("▶ Escucha en español", DATA.trial_close.audio_es) +
+      audioBlock("&#9654; Escucha en ingl&eacute;s &mdash; como lo tienes que decir t&uacute;", DATA.trial_close.audio_en) +
+      audioBlock("&#9654; Escucha en espa&ntilde;ol", DATA.trial_close.audio_es) +
       '</section>';
-    h += '<div class="section-head">Los 8 casos &mdash; toca uno y &iexcl;a practicar!</div>';
+    h += '<div class="section-head">Los 8 casos &mdash; toca uno y a practicar</div>';
     DATA.cases.forEach(function (c) {
-      var done = practiced(c.id) ? '<span class="done-badge">✓ Practicado</span>' : "";
-      h += '<section class="card">' +
-        '<div class="case-num">Caso ' + c.n + ' de 8' + done + '</div>' +
+      var isDone = practiced(c.id);
+      var doneChip = isDone ? '<span class="done-badge">&#10003; Practicado</span>' : "";
+      h += '<article class="tile' + (isDone ? ' done' : '') + '">' +
+        '<div class="tile-num">' + c.n + '</div>' +
+        '<div class="tile-body">' +
+        '<div class="case-num"><span>Caso ' + c.n + ' de 8</span>' + doneChip + '</div>' +
         '<h2>' + esc(c.title) + '</h2>' +
         '<p class="family"><b>La familia dice:</b> ' + esc(c.family_es) + '</p>' +
         '<p class="family-en">&ldquo;' + esc(c.family_en) + '&rdquo;</p>' +
-        '<button class="btn" data-go="case:' + c.id + '">¡A practicar este caso!</button>' +
-        '<button class="btn secondary small" data-title-audio="' + esc(c.title_audio) + '">▶ Escuchar el título</button>' +
-        '<button class="btn secondary small" data-go="steps:' + c.id + '">Ver los pasos</button>' +
-        '</section>';
+        '<div class="tile-actions">' +
+        '<button class="btn" data-go="case:' + c.id + '">Practicar este caso</button>' +
+        '<button class="btn secondary small" data-title-audio="' + esc(c.title_audio) + '">&#9654; Escuchar el t&iacute;tulo</button>' +
+        '</div>' +
+        '<button class="steps-link" data-go="steps:' + c.id + '">Ver los pasos &rarr;</button>' +
+        '</div></article>';
     });
     h += '<div class="section-head">La escalera de drops &mdash; tu plan para despu&eacute;s del s&iacute;</div>' +
       '<section class="card">' +
       '<p class="family">' + esc(DATA.drops.note) + '</p>';
-    DATA.drops.rungs.forEach(function (r) {
-      h += '<div class="drop-row"><span class="drop-price">' + esc(r.price) + '</span><span class="drop-desc">' + esc(r.desc) + '</span></div>';
+    DATA.drops.rungs.forEach(function (r, i) {
+      var inset = i * 16;
+      var width = 100 - i * 6;
+      h += '<div class="stair" style="margin-left:' + inset + 'px;width:calc(' + width + '% - ' + inset + 'px)">' +
+        '<div class="stair-inner"><div class="stair-price">' + esc(r.price) + '</div>' +
+        '<div class="stair-desc">' + esc(r.desc) + '</div></div></div>';
     });
     h += '<div class="note">' + esc(DATA.drops.justification) + '</div>' +
       '<div class="note">' + esc(DATA.drops.first_drop_numbers) + '</div>' +
@@ -176,14 +324,14 @@
 
   function renderCase(c, showSteps, autoplayTitle) {
     var h = "";
-    h += '<button class="back-link" data-go="home">← Todos los casos</button>';
+    h += '<button class="back-link" data-go="home">&larr; Todos los casos</button>';
     h += '<section class="card">' +
       '<div class="case-num">Caso ' + c.n + ' de 8</div>' +
       '<h2>' + esc(c.title) + '</h2>' +
       '<p class="family"><b>La familia dice:</b> ' + esc(c.family_es) + '</p>' +
       '<p class="family-en">&ldquo;' + esc(c.family_en) + '&rdquo;</p>' +
-      audioBlock("▶ Escucha el título del caso", c.title_audio) +
-      audioBlock("▶ Escucha el caso en español", c.intro_audio) +
+      audioBlock("&#9654; Escucha el t&iacute;tulo del caso", c.title_audio) +
+      audioBlock("&#9654; Escucha el caso en espa&ntilde;ol", c.intro_audio) +
       '<button class="btn" data-go="node:' + c.id + ':' + c.steps[0].id + '">Empezar por el Paso 1</button>' +
       '<button class="btn secondary small" data-go="steps:' + c.id + '">Ver todos los pasos</button>' +
       '</section>';
@@ -195,7 +343,7 @@
       h += '</ul></section>';
     }
     h += '<button class="btn ' + (practiced(c.id) ? 'gold' : 'secondary') + '" data-practice="' + c.id + '">' +
-      (practiced(c.id) ? '✓ Ya lo practiqué' : 'Marcar como practicado') + '</button>';
+      (practiced(c.id) ? '&#10003; Ya lo practiqu&eacute;' : 'Marcar como practicado') + '</button>';
     app.innerHTML = h;
     updateProgress();
     window.scrollTo(0, 0);
@@ -206,14 +354,14 @@
     var c = caseById(caseId);
     if (!c) { renderHome(); return; }
     var h = "";
-    h += '<button class="back-link" data-go="case:' + c.id + '">← Caso ' + c.n + '</button>';
+    h += '<button class="back-link" data-go="case:' + c.id + '">&larr; Caso ' + c.n + '</button>';
     h += '<button class="back-link" data-go="home" style="float:right">Todos los casos</button>';
 
     if (nodeId.indexOf("end:") === 0) {
       var end = c.ends[nodeId.slice(4)];
       h += '<section class="card">' +
         '<div class="step-title">Fin del camino</div>' +
-        '<h2 class="node-title">Así se cierra este caso</h2>' +
+        '<h2 class="node-title">As&iacute; se cierra este caso</h2>' +
         '<div class="end-box">' + esc(end.text_es) + '</div>' +
         '<button class="btn" data-go="steps:' + c.id + '">Repasar los pasos del caso</button>' +
         '<button class="btn secondary" data-go="home">Volver a los casos</button>' +
@@ -226,14 +374,14 @@
     if (nodeId.indexOf("ask:") === 0) {
       var ask = c.asks[nodeId.slice(4)];
       h += '<section class="card">' +
-        '<div class="step-title">Pregúntales por qué</div>' +
+        '<div class="step-title">Preg&uacute;ntales por qu&eacute;</div>' +
         '<h2 class="node-title">Escucha lo que te contestan</h2>' +
         '<div class="ask-box">' + esc(ask.text_es) + '</div>';
       if (ask.en) {
         ask.en.forEach(function (q) { h += '<div class="quote-en">&ldquo;' + esc(q) + '&rdquo;</div>'; });
         ask.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
-        h += audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", ask.audio_en);
-        h += audioBlock("▶ Escucha en español", ask.audio_es);
+        h += audioBlock("&#9654; Escucha en ingl&eacute;s &mdash; como lo tienes que decir t&uacute;", ask.audio_en);
+        h += audioBlock("&#9654; Escucha en espa&ntilde;ol", ask.audio_es);
       }
       h += '<div class="note">Escucha lo que te contestan y elige el paso que sigue.</div>' +
         '<button class="btn" data-go="steps:' + c.id + '">Ver los pasos del caso</button>' +
@@ -247,16 +395,16 @@
     var s = stepById(c, nodeId);
     if (!s) { renderCase(c, true); return; }
     h += '<section class="card">' +
-      '<div class="step-title">Caso ' + c.n + ' · ' + esc(c.title) + '</div>' +
+      '<div class="step-title">Caso ' + c.n + ' &middot; ' + esc(c.title) + '</div>' +
       '<h2 class="node-title">' + esc(s.title) + '</h2>';
-    h += '<div class="audio-label">Lo que tienes que decir — en inglés</div>';
+    h += '<div class="audio-label">Lo que tienes que decir &mdash; en ingl&eacute;s</div>';
     s.en.forEach(function (q) { h += '<div class="quote-en">&ldquo;' + esc(q) + '&rdquo;</div>'; });
-    h += '<div class="audio-label">En español — lo que significa</div>';
+    h += '<div class="audio-label">En espa&ntilde;ol &mdash; lo que significa</div>';
     s.es.forEach(function (q) { h += '<div class="quote-es">&ldquo;' + esc(q) + '&rdquo;</div>'; });
-    h += audioBlock("▶ Escucha en inglés — como lo tienes que decir tú", s.audio_en);
-    h += audioBlock("▶ Escucha en español", s.audio_es);
+    h += audioBlock("&#9654; Escucha en ingl&eacute;s &mdash; como lo tienes que decir t&uacute;", s.audio_en);
+    h += audioBlock("&#9654; Escucha en espa&ntilde;ol", s.audio_es);
     if (s.branches && s.branches.length) {
-      h += '<div class="branch-head">¿Qué te contesta la familia?</div>' +
+      h += '<div class="branch-head">&iquest;Qu&eacute; te contesta la familia?</div>' +
         '<div class="branch-sub">Toca lo que te digan y sigue el camino.</div>';
       s.branches.forEach(function (b, i) {
         var cls = i === 0 ? "btn branch-yes" : "btn branch-no";
@@ -305,7 +453,7 @@
     DATA = d;
     renderHome();
   }).catch(function (err) {
-    app.innerHTML = '<div class="loading">No se pudieron cargar los casos. Revisa tu conexión y vuelve a abrir la aplicación.</div>';
+    app.innerHTML = '<div class="loading">No se pudieron cargar los casos. Revisa tu conexi&oacute;n y vuelve a abrir la aplicaci&oacute;n.</div>';
   });
 })();
 </script>
