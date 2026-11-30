@@ -119,6 +119,150 @@
             {
               "label": "Si quieren preguntarle a un dueño",
               "target": "end:c1end2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c1ask1"
+            }
+          ]
+        },
+        {
+          "id": "c1s5",
+          "n": 5,
+          "title": "Paso 5 — No les gustan las multitudes: ellos eligen dónde y cuándo",
+          "en": [
+            "Because there's over 2,500 to 3,000 places that you can choose from that, you know, I'm sure some of them are not gonna have all of these kids, that's why people bind it is, because it's not made for one type of person.",
+            "There's something to fit everybody in what they do.",
+            "Maybe you don't wanna be around a bunch of people, you just want the long time with your wife.",
+            "This program allows you to choose between some other different places, but great places, like you and your wife wants to go, but you can pick the place you want anytime, and the place you want to be without any kind of these noises of people around."
+          ],
+          "es": [
+            "Porque hay más de 2,500 a 3,000 lugares entre los que puedes elegir, y estoy seguro de que algunos de ellos no van a tener toda esta gente, por eso la gente lo compra, porque no está hecho para un solo tipo de persona.",
+            "Hay algo para todos en lo que hacen.",
+            "Quizás no quieres estar rodeado de un montón de gente, solo quieres pasar tiempo con tu esposa.",
+            "Este programa te permite elegir entre otros lugares diferentes, pero lugares buenos, como los que tú y tu esposa quieren ir, y puedes elegir el lugar que quieras en cualquier momento, y el lugar donde quieres estar sin ningún tipo de estos ruidos de gente alrededor."
+          ],
+          "es_audio": "Paso 5. Porque hay más de dos mil quinientos a tres mil lugares entre los que puedes elegir, y estoy seguro de que algunos de ellos no van a tener toda esta gente, por eso la gente lo compra, porque no está hecho para un solo tipo de persona. Hay algo para todos en lo que hacen. Quizás no quieres estar rodeado de un montón de gente, solo quieres pasar tiempo con tu esposa. Este programa te permite elegir entre otros lugares diferentes, pero lugares buenos, como los que tú y tu esposa quieren ir, y puedes elegir el lugar que quieras en cualquier momento, y el lugar donde quieres estar sin ningún tipo de estos ruidos de gente alrededor.",
+          "audio_en": "c1s5-en.mp3",
+          "audio_es": "c1s5-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí, les gusta elegir",
+              "target": "c1s8"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c1ask1"
+            }
+          ]
+        },
+        {
+          "id": "c1s6",
+          "n": 6,
+          "title": "Paso 6 — No tienen el dinero: el Flex, $247 al mes, 90 días",
+          "en": [
+            "We have something called Flex program.",
+            "By doing the flex program, it goes down to $13,700.",
+            "Only $247 a month.",
+            "What I'm saying is, if it was something where you didn't have to put that down today and your monthly payment, how do you feel about that?",
+            "So we give it 90 days, same as cash. So you can take the 90 days and go get it in finance to make it happen."
+          ],
+          "es": [
+            "Tenemos algo que se llama programa Flex.",
+            "Con el programa Flex, baja a $13,700.",
+            "Solo $247 al mes.",
+            "Lo que te estoy diciendo es: si fuera algo en lo que no tuvieras que poner ese enganche hoy, ni el pago mensual, ¿cómo te sentirías con eso?",
+            "Te damos 90 días, igual que efectivo. Así puedes tomar los 90 días e ir a financiarlo para que se haga."
+          ],
+          "es_audio": "Paso 6. Tenemos algo que se llama programa Flex. Con el programa Flex, baja a trece mil setecientos dólares. Solo doscientos cuarenta y siete dólares al mes. Lo que te estoy diciendo es: si fuera algo en lo que no tuvieras que poner ese enganche hoy, ni el pago mensual, ¿cómo te sentirías con eso? Te damos noventa días, igual que efectivo. Así puedes tomar los noventa días e ir a financiarlo para que se haga.",
+          "audio_en": "c1s6-en.mp3",
+          "audio_es": "c1s6-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c1s8"
+            },
+            {
+              "label": "Si dicen que no, sigue siendo mucho",
+              "target": "c1s7"
+            }
+          ]
+        },
+        {
+          "id": "c1s7",
+          "n": 7,
+          "title": "Paso 7 — No tienen el enganche: Plan A, la tarjeta",
+          "en": [
+            "We allow them to go ahead and put the down payment. So, they ain't got to come up with money today. It gives them like six months to pay.",
+            "I will go ahead and ask my boss up to waive your $450 closing right here, just for trying for the car.",
+            "Plan A is the card."
+          ],
+          "es": [
+            "Les permitimos poner el enganche. Así no tienen que sacar dinero hoy. Les da como seis meses para pagar.",
+            "Voy a pedirle a mi jefe que les quite el cierre de $450 aquí mismo, solo por intentar la tarjeta.",
+            "El Plan A es la tarjeta."
+          ],
+          "es_audio": "Paso 7. Les permitimos poner el enganche. Así no tienen que sacar dinero hoy. Les da como seis meses para pagar. Voy a pedirle a mi jefe que les quite el cierre de cuatrocientos cincuenta dólares aquí mismo, solo por intentar la tarjeta. El Plan A es la tarjeta.",
+          "audio_en": "c1s7-en.mp3",
+          "audio_es": "c1s7-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí a la tarjeta",
+              "target": "end:c1end3"
+            },
+            {
+              "label": "Dicen que no a la tarjeta",
+              "target": "c1s9"
+            }
+          ]
+        },
+        {
+          "id": "c1s8",
+          "n": 8,
+          "title": "Paso 8 — El cierre: si te lo pongo en tu presupuesto, ¿es un beneficio?",
+          "en": [
+            "So my point is, if I could find something that, you know, that's in the budget range, and then allows you to go anywhere you wanna go with the type of accommodations that you like, do you feel like it would be a benefit?"
+          ],
+          "es": [
+            "Mi punto es: si pudiera encontrar algo que esté dentro del rango de su presupuesto, y que le permita ir a donde quiera ir, con el tipo de alojamiento que le gusta, ¿siente que sería un beneficio?"
+          ],
+          "es_audio": "Paso 8. Mi punto es: si pudiera encontrar algo que esté dentro del rango de su presupuesto, y que le permita ir a donde quiera ir, con el tipo de alojamiento que le gusta, ¿siente que sería un beneficio?",
+          "audio_en": "c1s8-en.mp3",
+          "audio_es": "c1s8-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c1end1"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "ask:c1ask1"
+            }
+          ]
+        },
+        {
+          "id": "c1s9",
+          "n": 9,
+          "title": "Paso 9 — Plan B: la mitad hoy, el resto en dos semanas",
+          "en": [
+            "You leave me that half today, because you said y'all probably can to do that. And I'm going to need the rest in two weeks.",
+            "For do we pender, you always say two weeks. I'll start with two weeks. Because I can know, I try not to do a pender pass. If I can help it, pass two months. Maybe three at the most."
+          ],
+          "es": [
+            "Me dejan esa mitad hoy, porque dijeron que probablemente sí pueden hacer eso. Y voy a necesitar el resto en dos semanas.",
+            "Para el pender, siempre dices dos semanas. Empiezo con dos semanas. Trato de no hacer un pender que pase de dos meses. Tres como máximo."
+          ],
+          "es_audio": "Paso 9. Me dejan esa mitad hoy, porque dijeron que probablemente sí pueden hacer eso. Y voy a necesitar el resto en dos semanas. Para el pender, siempre dices dos semanas. Empiezo con dos semanas. Trato de no hacer un pender que pase de dos meses. Tres como máximo.",
+          "audio_en": "c1s9-en.mp3",
+          "audio_es": "c1s9-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí a las dos semanas",
+              "target": "end:c1end4"
+            },
+            {
+              "label": "Dicen que no, ni en dos semanas",
+              "target": "end:c1end5"
             }
           ]
         }
@@ -129,6 +273,15 @@
         },
         "c1end2": {
           "text_es": "Déjalos, nunca les digas que no."
+        },
+        "c1end3": {
+          "text_es": "Pide la tarjeta y empieza el proceso."
+        },
+        "c1end4": {
+          "text_es": "Sube a preguntarle a Lynn."
+        },
+        "c1end5": {
+          "text_es": "Baja por la escalera de drops hasta que el precio les encaje: $46,900, $22,500, $13,700 Flex $247 al mes."
         }
       },
       "asks": {
@@ -142,7 +295,21 @@
           ],
           "es_audio": "Pregúntales por qué no. ¿Qué parte de esto no quieres hacer hoy?",
           "audio_en": "c1ask1-en.mp3",
-          "audio_es": "c1ask1-es.mp3"
+          "audio_es": "c1ask1-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es la gente / las multitudes",
+              "target": "c1s5"
+            },
+            {
+              "label": "Dicen que es el dinero",
+              "target": "c1s6"
+            },
+            {
+              "label": "Dicen que es el enganche",
+              "target": "c1s7"
+            }
+          ]
         }
       },
       "title_audio": "c1-title-es.mp3"
@@ -172,6 +339,10 @@
           "branches": [
             {
               "label": "Si dicen que sí",
+              "target": "c2s2"
+            },
+            {
+              "label": "Si dicen que no",
               "target": "c2s2"
             }
           ]
@@ -241,6 +412,10 @@
             {
               "label": "Si dicen que sí, es el momento",
               "target": "c2s5"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c2s5"
             }
           ]
         },
@@ -266,7 +441,7 @@
             },
             {
               "label": "Te dicen qué cambiaría",
-              "target": "end:c2end1"
+              "target": "c2s9"
             }
           ]
         },
@@ -345,12 +520,33 @@
               "target": "c2s5"
             }
           ]
+        },
+        {
+          "id": "c2s9",
+          "n": 9,
+          "title": "Paso 9 — Si eso cambiara, ¿lo harías hoy?",
+          "en": [
+            "If that changed, would this be something you would do today?"
+          ],
+          "es": [
+            "Si eso cambiara, ¿esto sería algo que harías hoy?"
+          ],
+          "es_audio": "Paso 9. Si eso cambiara, ¿esto sería algo que harías hoy?",
+          "audio_en": "c2s9-en.mp3",
+          "audio_es": "c2s9-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "end:c2end3"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c2s6"
+            }
+          ]
         }
       ],
       "ends": {
-        "c2end1": {
-          "text_es": "Eso es lo que los detiene: trabaja eso."
-        },
         "c2end2": {
           "text_es": "Cierra con el precio."
         },
@@ -389,6 +585,10 @@
             {
               "label": "Si dicen que sí, es correcto",
               "target": "c3s2"
+            },
+            {
+              "label": "Si dicen que no es correcto",
+              "target": "c3s2"
             }
           ]
         },
@@ -408,6 +608,10 @@
           "branches": [
             {
               "label": "Si aceptan la disculpa",
+              "target": "c3s3"
+            },
+            {
+              "label": "Si no aceptan la disculpa",
               "target": "c3s3"
             }
           ]
@@ -453,6 +657,10 @@
             {
               "label": "Si dicen que les gustó lo de hoy",
               "target": "c3s5"
+            },
+            {
+              "label": "Si dicen que no les gustó",
+              "target": "ask:c3ask1"
             }
           ]
         },
@@ -521,6 +729,30 @@
               "target": "c3s4"
             }
           ]
+        },
+        {
+          "id": "c3s8",
+          "n": 8,
+          "title": "Paso 8 — Lo que le faltó, lo arreglas y sigues",
+          "en": [
+            "I'll take care of that right now, and then let's look at what Glenn showed you today."
+          ],
+          "es": [
+            "Eso lo arreglo ahorita mismo, y después vemos lo que Glenn les enseñó hoy."
+          ],
+          "es_audio": "Paso 8. Eso lo arreglo ahorita mismo, y después vemos lo que Glenn les enseñó hoy.",
+          "audio_en": "c3s8-en.mp3",
+          "audio_es": "c3s8-es.mp3",
+          "branches": [
+            {
+              "label": "Aceptan que lo arregles",
+              "target": "c3s4"
+            },
+            {
+              "label": "Siguen enojados",
+              "target": "c3s2"
+            }
+          ]
         }
       ],
       "ends": {
@@ -530,7 +762,26 @@
       },
       "asks": {
         "c3ask1": {
-          "text_es": "Pregúntales qué le faltó para el 10."
+          "text_es": "Pregúntales qué le faltó para el 10.",
+          "en": [
+            "What would it take to make it a 10 for you?"
+          ],
+          "es": [
+            "¿Qué haría falta para que fuera un 10 para ustedes?"
+          ],
+          "es_audio": "Pregúntales qué le faltó para el 10. ¿Qué haría falta para que fuera un 10 para ustedes?",
+          "audio_en": "c3ask1-en.mp3",
+          "audio_es": "c3ask1-es.mp3",
+          "branches": [
+            {
+              "label": "Te dicen qué le faltó",
+              "target": "c3s8"
+            },
+            {
+              "label": "Siguen enojados",
+              "target": "c3s2"
+            }
+          ]
         }
       },
       "title_audio": "c3-title-es.mp3"
@@ -609,6 +860,10 @@
             {
               "label": "No llegan a la mitad",
               "target": "c4s4"
+            },
+            {
+              "label": "Preguntan qué les puedes hacer en el enganche",
+              "target": "c4s2"
             }
           ]
         },
@@ -692,7 +947,7 @@
             },
             {
               "label": "Si dicen que no",
-              "target": "c4s5"
+              "target": "c4s7"
             }
           ]
         },
@@ -718,6 +973,10 @@
           "audio_en": "c4s7-en.mp3",
           "audio_es": "c4s7-es.mp3",
           "branches": [
+            {
+              "label": "Dicen que sí al $76,900",
+              "target": "end:c4end1"
+            },
             {
               "label": "Dicen que el 76.9 es mucho",
               "target": "end:c4end4"
@@ -819,16 +1078,91 @@
               "target": "ask:c5ask1"
             }
           ]
+        },
+        {
+          "id": "c5s3",
+          "n": 3,
+          "title": "Paso 3 — Si el Flex sigue alto: baja al siguiente drop",
+          "en": [
+            "If the Flex is still too much, we can go lower — the next one down is $9,900, and after that $7,100."
+          ],
+          "es": [
+            "Si el Flex todavía es mucho, podemos bajar más: el siguiente es $9,900, y después $7,100."
+          ],
+          "es_audio": "Paso 3. Si el Flex todavía es mucho, podemos bajar más: el siguiente es nueve mil novecientos dólares, y después siete mil cien dólares.",
+          "audio_en": "c5s3-en.mp3",
+          "audio_es": "c5s3-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí al siguiente drop",
+              "target": "end:c5end2"
+            },
+            {
+              "label": "Si dicen que no, sigue siendo mucho",
+              "target": "end:c5end3"
+            }
+          ]
+        },
+        {
+          "id": "c5s4",
+          "n": 4,
+          "title": "Paso 4 — Si es el uso: no tienen que usarlo este año",
+          "en": [
+            "You can split it in half weeks. And the week that you don't use, you can roll over to the next year.",
+            "You don't have to start using it until the house is done."
+          ],
+          "es": [
+            "Pueden dividirlo en medias semanas. Y la semana que no usen, la pueden pasar al año siguiente.",
+            "No tienen que empezar a usarlo hasta que la casa esté lista."
+          ],
+          "es_audio": "Paso 4. Pueden dividirlo en medias semanas. Y la semana que no usen, la pueden pasar al año siguiente. No tienen que empezar a usarlo hasta que la casa esté lista.",
+          "audio_en": "c5s4-en.mp3",
+          "audio_es": "c5s4-es.mp3",
+          "branches": [
+            {
+              "label": "Si dicen que sí",
+              "target": "c5s2"
+            },
+            {
+              "label": "Si dicen que no",
+              "target": "c5s3"
+            }
+          ]
         }
       ],
       "ends": {
         "c5end1": {
           "text_es": "Empieza el proceso con ellos hoy."
+        },
+        "c5end2": {
+          "text_es": "Muestra el siguiente drop y cierra con 90 días igual que efectivo."
+        },
+        "c5end3": {
+          "text_es": "Baja por la escalera hasta que el precio les encaje: $7,100 Q, $6,000 Myrtle Beach."
         }
       },
       "asks": {
         "c5ask1": {
-          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?"
+          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?",
+          "en": [
+            "Is it the money, or is it the use?"
+          ],
+          "es": [
+            "¿Es el dinero o es el uso?"
+          ],
+          "es_audio": "Pregúntales por qué: ¿es el dinero o es el uso?",
+          "audio_en": "c5ask1-en.mp3",
+          "audio_es": "c5ask1-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es el dinero",
+              "target": "c5s3"
+            },
+            {
+              "label": "Dicen que es el uso",
+              "target": "c5s4"
+            }
+          ]
         }
       },
       "title_audio": "c5-title-es.mp3"
@@ -892,7 +1226,7 @@
             },
             {
               "label": "Si dicen que no",
-              "target": "ask:c6ask1"
+              "target": "c6s4"
             }
           ]
         },
@@ -980,10 +1314,52 @@
       },
       "asks": {
         "c6ask1": {
-          "text_es": "Pregúntales por qué: ¿qué es lo que los detiene?"
+          "text_es": "Pregúntales por qué: ¿qué es lo que los detiene?",
+          "en": [
+            "What is it that's holding you back?"
+          ],
+          "es": [
+            "¿Qué es lo que los detiene?"
+          ],
+          "es_audio": "Pregúntales por qué: ¿qué es lo que los detiene?",
+          "audio_en": "c6ask1-en.mp3",
+          "audio_es": "c6ask1-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es la gente",
+              "target": "c6s2"
+            },
+            {
+              "label": "Dicen que es el dinero",
+              "target": "c6s3"
+            },
+            {
+              "label": "Dicen que es River Terrace",
+              "target": "c6s5"
+            }
+          ]
         },
         "c6ask2": {
-          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?"
+          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?",
+          "en": [
+            "Is it the money, or is it the use?"
+          ],
+          "es": [
+            "¿Es el dinero o es el uso?"
+          ],
+          "es_audio": "Pregúntales por qué: ¿es el dinero o es el uso?",
+          "audio_en": "c6ask2-en.mp3",
+          "audio_es": "c6ask2-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es el dinero",
+              "target": "end:c6end1"
+            },
+            {
+              "label": "Dicen que es el uso",
+              "target": "c6s2"
+            }
+          ]
         }
       },
       "title_audio": "c6-title-es.mp3"
@@ -1044,6 +1420,10 @@
             {
               "label": "Si dicen que no",
               "target": "ask:c7ask1"
+            },
+            {
+              "label": "Piden más descuento",
+              "target": "c7s4"
             }
           ]
         },
@@ -1067,7 +1447,7 @@
             },
             {
               "label": "Dicen que no",
-              "target": "end:c7end1"
+              "target": "c7s5"
             }
           ]
         },
@@ -1094,19 +1474,68 @@
               "target": "ask:c7ask1"
             }
           ]
+        },
+        {
+          "id": "c7s5",
+          "n": 5,
+          "title": "Paso 5 — Cuando vuelven de hablar solos: ¿qué decidieron?",
+          "en": [
+            "So, what did you guys decide?",
+            "What do you like the most about the program?"
+          ],
+          "es": [
+            "Entonces, ¿qué decidieron?",
+            "¿Qué es lo que más les gusta del programa?"
+          ],
+          "es_audio": "Paso 5. Entonces, ¿qué decidieron? ¿Qué es lo que más les gusta del programa?",
+          "audio_en": "c7s5-en.mp3",
+          "audio_es": "c7s5-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que sí",
+              "target": "end:c7end3"
+            },
+            {
+              "label": "Dicen que todavía no",
+              "target": "c7s4"
+            }
+          ]
         }
       ],
       "ends": {
-        "c7end1": {
-          "text_es": "Déjalos hablar solos un minuto."
-        },
         "c7end2": {
-          "text_es": "Mantén el precio y no bajes más."
+          "text_es": "Mantén el precio, no bajes más, y pide el dinero."
+        },
+        "c7end3": {
+          "text_es": "Pide el dinero y empieza el papeleo."
         }
       },
       "asks": {
         "c7ask1": {
-          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?"
+          "text_es": "Pregúntales por qué: ¿es el dinero o es el uso?",
+          "en": [
+            "Is it the money, or is it the use?"
+          ],
+          "es": [
+            "¿Es el dinero o es el uso?"
+          ],
+          "es_audio": "Pregúntales por qué: ¿es el dinero o es el uso?",
+          "audio_en": "c7ask1-en.mp3",
+          "audio_es": "c7ask1-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es el dinero",
+              "target": "c7s2"
+            },
+            {
+              "label": "Dicen que es el uso",
+              "target": "c7s1"
+            },
+            {
+              "label": "Quieren hablar solos",
+              "target": "c7s5"
+            }
+          ]
         }
       },
       "title_audio": "c7-title-es.mp3"
@@ -1199,6 +1628,10 @@
             {
               "label": "Si dicen que no",
               "target": "ask:c8ask1"
+            },
+            {
+              "label": "Dicen \"supongo\" / \"probablemente\"",
+              "target": "c8s4"
             }
           ]
         },
@@ -1234,7 +1667,30 @@
       },
       "asks": {
         "c8ask1": {
-          "text_es": "Pregúntales por qué: ¿qué es lo que los detiene?"
+          "text_es": "Pregúntales por qué: ¿qué es lo que los detiene?",
+          "en": [
+            "What is it that's holding you back?"
+          ],
+          "es": [
+            "¿Qué es lo que los detiene?"
+          ],
+          "es_audio": "Pregúntales por qué: ¿qué es lo que los detiene?",
+          "audio_en": "c8ask1-en.mp3",
+          "audio_es": "c8ask1-es.mp3",
+          "branches": [
+            {
+              "label": "Dicen que es el dinero",
+              "target": "c8s3"
+            },
+            {
+              "label": "Dicen que es la confianza",
+              "target": "c8s2"
+            },
+            {
+              "label": "Insisten en hablar con el asesor",
+              "target": "c8s1"
+            }
+          ]
         }
       },
       "title_audio": "c8-title-es.mp3"
